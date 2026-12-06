@@ -58,7 +58,8 @@ def voices_for(rec_id):
 async def tts_edge(text, voice, rate, pitch):
     import edge_tts  # imported here so --engine test works without the package
     audio = bytearray()
-    async for chunk in edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).stream():
+    proxy = os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy') or None  # e.g. office networks
+    async for chunk in edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, proxy=proxy).stream():
         if chunk.get('type') == 'audio':
             audio.extend(chunk['data'])
     if not audio:
