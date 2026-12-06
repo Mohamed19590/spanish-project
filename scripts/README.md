@@ -11,6 +11,7 @@ Python 3.9+, standard library only (`rapidfuzz` is optional and only speeds up C
 | `evaluate_fields.py` | Precision/recall for diagnoses, medications (plus dose/frequency), allergies and vitals |
 | `validate_dataset.py` | Checks naming, completeness and TextGrid validity; prints progress out of 24 |
 | `make_synthetic_transcripts.py` | Writes SYNTHETIC PriMock57-style transcripts for all 24 consultations into `transcripts/synthetic/` (testing and training only) |
+| `make_synthetic_audio.py` | Turns those transcripts into SYNTHETIC recordings with Egyptian Arabic neural voices (`audio/synthetic/syn_*.wav` + re-timed TextGrids); needs `pip install edge-tts miniaudio` and internet |
 | `utils.py` | Shared TextGrid reading/writing and tag handling |
 
 Try them on the synthetic demo:

@@ -10,3 +10,7 @@ original/eg_s01_p1.m4a   original phone file, kept unchanged
 ```
 
 Expected total: 24 files, 2-4 hours of audio.
+
+## Synthetic audio (optional, for rehearsal only)
+
+`python scripts/make_synthetic_audio.py` turns the synthetic transcripts into machine-voiced recordings in `audio/synthetic/` (also ignored by Git). The file names start with `syn_` (e.g. `syn_eg_s01_p1.wav`) so they can never be confused with real recordings. Use them only to rehearse the pipeline; see `transcripts/synthetic/README.md`.

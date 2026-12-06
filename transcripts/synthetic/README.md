@@ -29,7 +29,21 @@ python scripts/make_synthetic_transcripts.py --out transcripts/synthetic
 
 1. **Testing the scripts end to end** (merge, WER/CER, English-term error rate) before real data exists.
 2. **Showing the transcriber (A1) the target format** for a full consultation, not only the short demo in `examples/`.
-3. **Rehearsing the Madrid pipeline**: IRYCIS can, if they wish, turn these into synthetic speech to check that Berta runs, file names match and the scoring works, before the real audio arrives.
+3. **Rehearsing the Madrid pipeline**: turned into synthetic speech (next section), they let IRYCIS check that Berta runs, file names match and the scoring works, before the real audio arrives.
+
+## Synthetic audio from these transcripts
+
+`scripts/make_synthetic_audio.py` reads `raw/` and makes 24 machine-voiced recordings with the Microsoft neural Egyptian Arabic voices (`ar-EG-ShakirNeural`, male, and `ar-EG-SalmaNeural`, female). Doctor and patient always get different voices, and each pair uses its own speed and pitch.
+
+```bash
+pip install edge-tts miniaudio                                   # once
+python scripts/make_synthetic_audio.py --only eg_s01_p1          # one file, listen to it first
+python scripts/make_synthetic_audio.py                           # all 24 (about 15-30 minutes, needs internet)
+```
+
+Output in `audio/synthetic/` (ignored by Git): `syn_eg_sNN_pX.wav` (16 kHz mono, both speakers on one track), `syn_eg_sNN_pX_doctor.TextGrid` and `syn_eg_sNN_pX_patient.TextGrid` re-timed to the audio, and `manifest.csv`. A stopped run continues where it stopped. `--engine test` makes beeps instead of voices to check everything offline.
+
+This audio is clean speech read by a machine, with English words spoken by an Arabic voice. Berta's error rate on it says nothing about real Egyptian consultations. If it is sent to Madrid, label it **SYNTHETIC** and keep it apart from the real recordings.
 
 ## What they must NOT be used for
 
