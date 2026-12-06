@@ -1,0 +1,66 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 50.0 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Doctor" 
+        xmin = 0 
+        xmax = 50.0 
+        intervals: size = 13 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.5 
+            text = "" 
+        intervals [2]:
+            xmin = 0.5 
+            xmax = 3.8 
+            text = "أهلاً يا أستاذ، اتفضل. خير، إيه اللي جابك النهارده؟" 
+        intervals [3]:
+            xmin = 3.8 
+            xmax = 9.3 
+            text = "" 
+        intervals [4]:
+            xmin = 9.3 
+            xmax = 12.6 
+            text = "من إمتى الصداع ده؟ وبتاخد ال Concor بانتظام؟" 
+        intervals [5]:
+            xmin = 12.6 
+            xmax = 17.8 
+            text = "" 
+        intervals [6]:
+            xmin = 17.8 
+            xmax = 24.5 
+            text = "طيب، ده سبب مهم. قستلك الضغط دلوقتي: BP 165 على 100، وال pulse 88." 
+        intervals [7]:
+            xmin = 24.5 
+            xmax = 26.5 
+            text = "" 
+        intervals [8]:
+            xmin = 26.5 
+            xmax = 33.0 
+            text = "أيوة عالي. هنرجع ال Concor 5 مللي مرة في اليوم، ونضيف Norvasc 5 مللي." 
+        intervals [9]:
+            xmin = 33.0 
+            xmax = 33.2 
+            text = "" 
+        intervals [10]:
+            xmin = 33.2 
+            xmax = 39.0 
+            text = "وعايزك تعمل ECG و lipid profile و creatinine و potassium، ونقلل الملح خالص." 
+        intervals [11]:
+            xmin = 39.0 
+            xmax = 43.3 
+            text = "" 
+        intervals [12]:
+            xmin = 43.3 
+            xmax = 49.2 
+            text = "أيوة، الضغط محتاج علاج مستمر. نشوفك follow-up بعد أسبوعين ومعاك قراءات الضغط." 
+        intervals [13]:
+            xmin = 49.2 
+            xmax = 50.0 
+            text = "" 

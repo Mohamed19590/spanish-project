@@ -1,0 +1,17 @@
+{
+  "recording_id": "eg_s00_demo",
+  "case_id": "s01",
+  "pair_id": "demo",
+  "day": 1,
+  "consultation": 1,
+  "presenting_complaint": "الضغط عالي معايا الأيام دي، وعندي صداع ورا راسي الصبح",
+  "note": "Known HTN, f/u. 3/52 morning occipital headache. Stopped Concor 10/7 ago (ran out).\n\nO/E: BP 165/100, HR 88.\n\nImp: uncontrolled HTN 2ry to non-adherence.\n\nPlan: restart Concor 5 mg OD, add Norvasc 5 mg OD. Low-salt diet. ECG, lipid profile, creatinine, K+. Home BP readings. F/U 2/52.",
+  "highlights": [
+    "uncontrolled HTN",
+    "Stopped Concor",
+    "add Norvasc 5 mg OD",
+    "BP 165/100"
+  ],
+  "written_by": "D0 (synthetic)",
+  "written_on": "2026-12-06"
+}

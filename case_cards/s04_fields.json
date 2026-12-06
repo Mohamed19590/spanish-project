@@ -1,0 +1,59 @@
+{
+  "case_id": "s04",
+  "title": "Acute tonsillitis in a patient allergic to penicillin",
+  "diagnoses": [
+    {
+      "text": "Acute tonsillitis",
+      "icd10": "J03.9"
+    }
+  ],
+  "medications": [
+    {
+      "brand": "Zithromax",
+      "generic": "azithromycin",
+      "dose": "500 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "duration": "3 days",
+      "status": "new"
+    },
+    {
+      "brand": "Brufen",
+      "generic": "ibuprofen",
+      "dose": "400 mg",
+      "route": "oral",
+      "frequency": "three times daily after meals",
+      "duration": "5 days",
+      "status": "new"
+    }
+  ],
+  "allergies": [
+    {
+      "substance": "penicillin",
+      "brand": "Augmentin",
+      "reaction": "lip swelling and hives"
+    }
+  ],
+  "allergy_status": "allergy recorded",
+  "vitals": {
+    "temp_c": 38.6,
+    "heart_rate": 104,
+    "bp_systolic": 110,
+    "bp_diastolic": 70,
+    "spo2": 98
+  },
+  "investigations": [],
+  "follow_up": "3 days if not better",
+  "english_terms": [
+    "tonsillitis",
+    "Augmentin",
+    "penicillin",
+    "allergy",
+    "Zithromax",
+    "Brufen",
+    "gargle",
+    "temperature",
+    "lymph",
+    "nodes"
+  ]
+}

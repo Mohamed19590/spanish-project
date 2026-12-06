@@ -1,0 +1,50 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 50.0 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 50.0 
+        intervals: size = 9 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 4.2 
+            text = "" 
+        intervals [2]:
+            xmin = 4.2 
+            xmax = 8.9 
+            text = "والله يا دكتور الضغط عالي معايا الأيام دي، وعندي صداع ورا راسي الصبح." 
+        intervals [3]:
+            xmin = 8.9 
+            xmax = 13.0 
+            text = "" 
+        intervals [4]:
+            xmin = 13.0 
+            xmax = 17.4 
+            text = "من حوالي تلات أسابيع. والدوا خلص من عشر أيام ومجبتوش." 
+        intervals [5]:
+            xmin = 17.4 
+            xmax = 24.9 
+            text = "" 
+        intervals [6]:
+            xmin = 24.9 
+            xmax = 26.1 
+            text = "يعني عالي أوي كده؟" 
+        intervals [7]:
+            xmin = 26.1 
+            xmax = 39.4 
+            text = "" 
+        intervals [8]:
+            xmin = 39.4 
+            xmax = 43.0 
+            text = "<UNSURE>حاضر</UNSURE> يا دكتور. هو أنا لازم آخد الدوا ده على طول؟" 
+        intervals [9]:
+            xmin = 43.0 
+            xmax = 50.0 
+            text = "" 

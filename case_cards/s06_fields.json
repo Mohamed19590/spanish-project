@@ -1,0 +1,97 @@
+{
+  "case_id": "s06",
+  "title": "Dyspepsia with positive H. pylori and NSAID use",
+  "diagnoses": [
+    {
+      "text": "Gastritis with Helicobacter pylori infection",
+      "icd10": "K29.7"
+    },
+    {
+      "text": "Helicobacter pylori infection",
+      "icd10": "B96.8"
+    }
+  ],
+  "medications": [
+    {
+      "brand": "Nexium",
+      "generic": "esomeprazole",
+      "dose": "40 mg",
+      "route": "oral",
+      "frequency": "twice daily before meals",
+      "duration": "14 days, then once daily for 4 weeks",
+      "status": "new"
+    },
+    {
+      "brand": "Klacid",
+      "generic": "clarithromycin",
+      "dose": "500 mg",
+      "route": "oral",
+      "frequency": "twice daily",
+      "duration": "14 days",
+      "status": "new"
+    },
+    {
+      "brand": "Amoxil",
+      "generic": "amoxicillin",
+      "dose": "1 g",
+      "route": "oral",
+      "frequency": "twice daily",
+      "duration": "14 days",
+      "status": "new"
+    },
+    {
+      "brand": "Cataflam",
+      "generic": "diclofenac potassium",
+      "dose": "50 mg",
+      "route": "oral",
+      "frequency": "as needed",
+      "duration": "stopped",
+      "status": "stopped"
+    },
+    {
+      "brand": "Panadol",
+      "generic": "paracetamol",
+      "dose": "500 mg",
+      "route": "oral",
+      "frequency": "as needed",
+      "duration": "as needed",
+      "status": "new"
+    },
+    {
+      "brand": "Gaviscon",
+      "generic": "sodium alginate",
+      "dose": "10 ml",
+      "route": "oral",
+      "frequency": "as needed",
+      "duration": "as needed",
+      "status": "continued"
+    }
+  ],
+  "allergies": [],
+  "allergy_status": "no known drug allergies",
+  "vitals": {
+    "bp_systolic": 125,
+    "bp_diastolic": 80,
+    "heart_rate": 76,
+    "weight_kg": 80
+  },
+  "investigations": [
+    "H. pylori stool antigen (done: positive)",
+    "repeat H. pylori stool antigen after treatment"
+  ],
+  "follow_up": "4 weeks after treatment, with repeat stool antigen",
+  "english_terms": [
+    "H.",
+    "pylori",
+    "Cataflam",
+    "Gaviscon",
+    "Nexium",
+    "Klacid",
+    "Amoxil",
+    "Panadol",
+    "stool",
+    "antigen",
+    "triple",
+    "therapy"
+  ]
+}

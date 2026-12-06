@@ -1,0 +1,1 @@
+run_id,recording_id,date,berta_commit,transcription_service,asr_model,language_setting,llm_service,llm_model,note_template,hardware,transcription_seconds,note_generation_seconds,field_extraction_seconds,notes

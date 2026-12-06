@@ -1,0 +1,27 @@
+# Audio never goes into Git (see docs/04_data_transfer_protocol.md)
+audio/*
+!audio/README.md
+original/
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.flac
+
+# Signed consent forms stay in Egypt, on paper or an institutional drive
+consent/signed/
+
+# Blinding key for note rating: coordinator only
+human_eval_data/blinding_key.csv
+
+# Transfer archives
+*.7z
+transfer/
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

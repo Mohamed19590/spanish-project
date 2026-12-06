@@ -1,0 +1,55 @@
+{
+  "case_id": "s05",
+  "title": "Acute uncomplicated cystitis",
+  "diagnoses": [
+    {
+      "text": "Acute cystitis",
+      "icd10": "N30.0"
+    }
+  ],
+  "medications": [
+    {
+      "brand": "Uvamin Retard",
+      "generic": "nitrofurantoin",
+      "dose": "100 mg",
+      "route": "oral",
+      "frequency": "twice daily",
+      "duration": "5 days",
+      "status": "new"
+    },
+    {
+      "brand": "Panadol",
+      "generic": "paracetamol",
+      "dose": "500 mg",
+      "route": "oral",
+      "frequency": "as needed",
+      "duration": "as needed",
+      "status": "new"
+    }
+  ],
+  "allergies": [],
+  "allergy_status": "no known drug allergies",
+  "vitals": {
+    "temp_c": 37.1,
+    "bp_systolic": 120,
+    "bp_diastolic": 80,
+    "heart_rate": 82
+  },
+  "investigations": [
+    "urine dipstick (done: leukocytes ++, nitrite positive)",
+    "urine culture and sensitivity"
+  ],
+  "follow_up": "3 days",
+  "english_terms": [
+    "UTI",
+    "cystitis",
+    "urine",
+    "culture",
+    "dipstick",
+    "nitrite",
+    "Uvamin",
+    "Panadol",
+    "antibiotic",
+    "IUD"
+  ]
+}

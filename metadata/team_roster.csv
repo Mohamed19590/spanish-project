@@ -1,0 +1,12 @@
+role_code,role,required,requirements,institution,specialty_or_background,consent_or_confidentiality_id,confirmed,sessions_booked
+C1,Coordinator,1,"Organises sessions, data, transfer, contact with IRYCIS",,,,yes,
+D1,"Doctor (role-play), pair p1",1,"Practising Egyptian doctor, natural English terms",,,,no,
+D2,"Doctor (role-play), pair p2",1,"Practising Egyptian doctor, natural English terms",,,,no,
+D3,"Doctor (role-play), pair p3",1,"Practising Egyptian doctor, natural English terms",,,,no,
+P1,"Patient actor, pair p1",1,"Ordinary Egyptian Arabic, no medical jargon",,,,no,
+P2,"Patient actor, pair p2",1,"Ordinary Egyptian Arabic, no medical jargon",,,,no,
+P3,"Patient actor, pair p3",1,"Ordinary Egyptian Arabic, no medical jargon",,,,no,
+A1,Transcriber,1,Fluent Egyptian Arabic + English medical terms; 15-30 hours; Praat,,,,no,
+A2,Transcript checker (optional),1,Same profile as A1; checks 2-4 transcripts,,,,no,
+R1,Note rater,1,Doctor who did not act in the rated cases; 4-8 hours,,,,no,
+R2,Note rater,1,Doctor who did not act in the rated cases; 4-8 hours,,,,no,

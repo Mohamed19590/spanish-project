@@ -1,0 +1,42 @@
+{
+  "diagnoses": [
+    {
+      "text": "Hypertension",
+      "icd10": "I10"
+    }
+  ],
+  "medications": [
+    {
+      "brand": "Concor",
+      "generic": "bisoprolol",
+      "dose": "5 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "duration": "long-term",
+      "status": "restarted"
+    },
+    {
+      "brand": "Norvasc",
+      "generic": "amlodipine",
+      "dose": "10 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "duration": "long-term",
+      "status": "new"
+    }
+  ],
+  "allergies": [],
+  "allergy_status": "not discussed",
+  "vitals": {
+    "bp_systolic": 165,
+    "bp_diastolic": 100,
+    "heart_rate": 88
+  },
+  "investigations": [
+    "ECG",
+    "lipid profile",
+    "creatinine",
+    "potassium"
+  ],
+  "follow_up": "2 weeks"
+}

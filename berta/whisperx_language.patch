@@ -1,0 +1,36 @@
+diff --git a/web-api/app/config/__init__.py b/web-api/app/config/__init__.py
+index 1f1e2c9..1c5e171 100644
+--- a/web-api/app/config/__init__.py
++++ b/web-api/app/config/__init__.py
+@@ -60,6 +60,7 @@ class Settings(BaseSettings):
+ 
+     # WhisperX Configuration
+     WHISPERX_DEVICE: str = "cpu"  # Can be "cpu" or "cuda" or "cuda:0", "cuda:1", etc.
++    WHISPERX_LANGUAGE: str | None = None  # e.g. "ar" to force Arabic; None = auto-detect (original behaviour)
+ 
+     AWS_ACCESS_KEY_ID: str | None = None
+     AWS_SECRET_ACCESS_KEY: str | None = None
+diff --git a/web-api/app/services/whisperx.py b/web-api/app/services/whisperx.py
+index d5615ca..72dda30 100644
+--- a/web-api/app/services/whisperx.py
++++ b/web-api/app/services/whisperx.py
+@@ -176,7 +176,8 @@ class WhisperXTranscriptionService(TranscriptionService):
+                     with warnings.catch_warnings():
+                         warnings.simplefilter("ignore")
+                         result = self.model.transcribe(
+-                            audio, batch_size=self.config.batch_size
++                            audio, batch_size=self.config.batch_size,
++                            language=settings.WHISPERX_LANGUAGE or None,
+                         )
+ 
+                     if not result:
+@@ -196,7 +197,8 @@ class WhisperXTranscriptionService(TranscriptionService):
+                         )
+                         try:
+                             result = self.model.transcribe(
+-                                audio, batch_size=self.config.batch_size // 2
++                                audio, batch_size=self.config.batch_size // 2,
++                                language=settings.WHISPERX_LANGUAGE or None,
+                             )
+                             if not result or "segments" not in result:
+                                 logger.error(f"Transcription with reduced batch size returned invalid result: {result}")

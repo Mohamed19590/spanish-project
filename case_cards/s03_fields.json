@@ -1,0 +1,82 @@
+{
+  "case_id": "s03",
+  "title": "Acute gastroenteritis after street food",
+  "diagnoses": [
+    {
+      "text": "Acute gastroenteritis, presumed infectious",
+      "icd10": "A09"
+    },
+    {
+      "text": "Mild dehydration",
+      "icd10": "E86"
+    }
+  ],
+  "medications": [
+    {
+      "brand": "Rehydran",
+      "generic": "oral rehydration salts",
+      "dose": "1 sachet",
+      "route": "oral",
+      "frequency": "after each loose stool",
+      "duration": "until diarrhoea stops",
+      "status": "new"
+    },
+    {
+      "brand": "Antinal",
+      "generic": "nifuroxazide",
+      "dose": "200 mg",
+      "route": "oral",
+      "frequency": "every 6 hours",
+      "duration": "5 days",
+      "status": "new"
+    },
+    {
+      "brand": "Motilium",
+      "generic": "domperidone",
+      "dose": "10 mg",
+      "route": "oral",
+      "frequency": "three times daily before meals",
+      "duration": "3 days",
+      "status": "new"
+    },
+    {
+      "brand": "Panadol",
+      "generic": "paracetamol",
+      "dose": "500 mg",
+      "route": "oral",
+      "frequency": "every 6-8 hours as needed",
+      "duration": "as needed",
+      "status": "new"
+    }
+  ],
+  "allergies": [
+    {
+      "substance": "metronidazole",
+      "brand": "Flagyl",
+      "reaction": "itching and vomiting"
+    }
+  ],
+  "allergy_status": "allergy recorded",
+  "vitals": {
+    "temp_c": 37.9,
+    "bp_systolic": 115,
+    "bp_diastolic": 75,
+    "heart_rate": 98
+  },
+  "investigations": [
+    "stool analysis (if not improving in 3 days)"
+  ],
+  "follow_up": "3 days if not improving",
+  "english_terms": [
+    "Rehydran",
+    "Antinal",
+    "Motilium",
+    "Panadol",
+    "Flagyl",
+    "dehydration",
+    "stool",
+    "analysis",
+    "gastroenteritis",
+    "fluids"
+  ]
+}

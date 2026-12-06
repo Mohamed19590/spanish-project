@@ -1,0 +1,3 @@
+# The scripts use only the Python standard library (Python 3.9+).
+# Optional: makes CER much faster on long recordings.
+rapidfuzz>=3.0

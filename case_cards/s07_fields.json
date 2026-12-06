@@ -1,0 +1,69 @@
+{
+  "case_id": "s07",
+  "title": "Asthma, mild exacerbation, not on a controller",
+  "diagnoses": [
+    {
+      "text": "Asthma, uncontrolled, mild exacerbation",
+      "icd10": "J45.9"
+    }
+  ],
+  "medications": [
+    {
+      "brand": "Seretide Diskus",
+      "generic": "fluticasone/salmeterol",
+      "dose": "250/50 mcg",
+      "route": "inhaled",
+      "frequency": "twice daily",
+      "duration": "long-term",
+      "status": "new"
+    },
+    {
+      "brand": "Ventolin",
+      "generic": "salbutamol",
+      "dose": "2 puffs",
+      "route": "inhaled",
+      "frequency": "as needed",
+      "duration": "as needed",
+      "status": "continued"
+    },
+    {
+      "brand": "",
+      "generic": "prednisolone",
+      "dose": "40 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "duration": "5 days",
+      "status": "new"
+    }
+  ],
+  "allergies": [
+    {
+      "substance": "aspirin",
+      "brand": "",
+      "reaction": "bronchospasm (wheeze)"
+    }
+  ],
+  "allergy_status": "allergy recorded",
+  "vitals": {
+    "spo2": 95,
+    "respiratory_rate": 22,
+    "heart_rate": 100,
+    "temp_c": 37.0,
+    "peak_flow_l_min": 300
+  },
+  "investigations": [],
+  "follow_up": "1 week",
+  "english_terms": [
+    "asthma",
+    "Ventolin",
+    "Seretide",
+    "inhaler",
+    "wheeze",
+    "prednisolone",
+    "aspirin",
+    "peak",
+    "flow",
+    "saturation",
+    "controller"
+  ]
+}

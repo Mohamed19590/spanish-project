@@ -1,0 +1,98 @@
+{
+  "case_id": "s02",
+  "title": "Type 2 diabetes follow-up, poor control with neuropathy",
+  "diagnoses": [
+    {
+      "text": "Type 2 diabetes mellitus, poorly controlled, with peripheral neuropathy",
+      "icd10": "E11.4"
+    },
+    {
+      "text": "Essential hypertension, controlled",
+      "icd10": "I10"
+    }
+  ],
+  "medications": [
+    {
+      "brand": "Glucophage",
+      "generic": "metformin",
+      "dose": "1000 mg",
+      "route": "oral",
+      "frequency": "twice daily",
+      "duration": "long-term",
+      "status": "continued"
+    },
+    {
+      "brand": "Amaryl",
+      "generic": "glimepiride",
+      "dose": "4 mg",
+      "route": "oral",
+      "frequency": "once daily before breakfast",
+      "duration": "long-term",
+      "status": "dose_changed"
+    },
+    {
+      "brand": "Januvia",
+      "generic": "sitagliptin",
+      "dose": "100 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "duration": "long-term",
+      "status": "new"
+    },
+    {
+      "brand": "Tritace",
+      "generic": "ramipril",
+      "dose": "5 mg",
+      "route": "oral",
+      "frequency": "once daily",
+      "duration": "long-term",
+      "status": "continued"
+    },
+    {
+      "brand": "Milga",
+      "generic": "benfotiamine (vitamin B)",
+      "dose": "1 tablet",
+      "route": "oral",
+      "frequency": "twice daily",
+      "duration": "3 months",
+      "status": "new"
+    }
+  ],
+  "allergies": [
+    {
+      "substance": "co-trimoxazole",
+      "brand": "Septrin",
+      "reaction": "skin rash"
+    }
+  ],
+  "allergy_status": "allergy recorded",
+  "vitals": {
+    "bp_systolic": 130,
+    "bp_diastolic": 80,
+    "heart_rate": 80,
+    "weight_kg": 85,
+    "random_blood_sugar_mg_dl": 280,
+    "hba1c_percent": 9.2
+  },
+  "investigations": [
+    "serum creatinine",
+    "urine albumin/creatinine ratio",
+    "lipid profile",
+    "fundus examination"
+  ],
+  "follow_up": "1 month",
+  "english_terms": [
+    "HbA1c",
+    "Glucophage",
+    "Amaryl",
+    "Januvia",
+    "Tritace",
+    "Milga",
+    "Septrin",
+    "neuropathy",
+    "insulin",
+    "fundus",
+    "creatinine",
+    "diet"
+  ]
+}
