@@ -10,6 +10,14 @@ original/
 *.opus
 *.flac
 
+# Only exception: SYNTHETIC machine-voiced audio (no real people), always named syn_*
+!audio/synthetic/
+audio/synthetic/*
+!audio/synthetic/README.md
+!audio/synthetic/manifest.csv
+!audio/synthetic/syn_*.wav
+!audio/synthetic/syn_*.TextGrid
+
 # Signed consent forms stay in Egypt, on paper or an institutional drive
 consent/signed/
 

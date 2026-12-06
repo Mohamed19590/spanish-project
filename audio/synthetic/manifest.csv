@@ -1,0 +1,4 @@
+file,recording_id,duration_sec,utterances,doctor_voice,patient_voice,engine
+syn_eg_s01_p1.wav,eg_s01_p1,266.31,53,Sarah,Tareq,VoiceTut-TTS (SYNTHETIC)
+syn_eg_s04_p2.wav,eg_s04_p2,143.409,29,Karim,Mariam,VoiceTut-TTS (SYNTHETIC)
+syn_eg_s07_p3.wav,eg_s07_p3,195.636,36,Hassan,Rana,VoiceTut-TTS (SYNTHETIC)

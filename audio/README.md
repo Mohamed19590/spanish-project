@@ -13,4 +13,4 @@ Expected total: 24 files, 2-4 hours of audio.
 
 ## Synthetic audio (optional, for rehearsal only)
 
-`python scripts/make_synthetic_audio.py` turns the synthetic transcripts into machine-voiced recordings in `audio/synthetic/` (also ignored by Git). The file names start with `syn_` (e.g. `syn_eg_s01_p1.wav`) so they can never be confused with real recordings. Use them only to rehearse the pipeline; see `transcripts/synthetic/README.md`.
+`audio/synthetic/` holds 3 machine-voiced recordings made with VoiceTut-TTS (`syn_eg_s01_p1`, `syn_eg_s04_p2`, `syn_eg_s07_p3`) with matching TextGrids. They are the only audio committed to Git, because no real person is recorded; `.gitignore` allows only `audio/synthetic/syn_*` files. More can be made with `scripts/colab_voicetut_synthetic_audio.ipynb` (VoiceTut voices) or `scripts/make_synthetic_audio.py` (Microsoft voices). The `syn_` prefix keeps them apart from real recordings. Use them only to rehearse the pipeline; see `audio/synthetic/README.md`.

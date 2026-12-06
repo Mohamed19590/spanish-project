@@ -1,0 +1,194 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 266.31 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 266.31 
+        intervals: size = 45 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 7.38 
+            text = "" 
+        intervals [2]:
+            xmin = 7.38 
+            xmax = 13.704 
+            text = "أهلا يا دكتور. أنا جاي متابعة ضغط، بس الضغط عالي معايا الأيام دي، وعندي صداع ورا راسي الصبح." 
+        intervals [3]:
+            xmin = 13.704 
+            xmax = 18.05 
+            text = "" 
+        intervals [4]:
+            xmin = 18.05 
+            xmax = 21.937 
+            text = "بقاله حوالي 3 أسابيع. بصحى الصبح ألاقي راسي تقيلة من ورا." 
+        intervals [5]:
+            xmin = 21.937 
+            xmax = 27.45 
+            text = "" 
+        intervals [6]:
+            xmin = 27.45 
+            xmax = 30.277 
+            text = "آه قسته كذا مرة، كان حوالي 160 على 100." 
+        intervals [7]:
+            xmin = 30.277 
+            xmax = 35.51 
+            text = "" 
+        intervals [8]:
+            xmin = 35.51 
+            xmax = 37.165 
+            text = "من حوالي 4 سنين." 
+        intervals [9]:
+            xmin = 37.165 
+            xmax = 40.38 
+            text = "" 
+        intervals [10]:
+            xmin = 40.38 
+            xmax = 43.558 
+            text = "كنت باخد Concor، بس بصراحة وقفته من حوالي 10 أيام." 
+        intervals [11]:
+            xmin = 43.558 
+            xmax = 47.74 
+            text = "" 
+        intervals [12]:
+            xmin = 47.74 
+            xmax = 50.525 
+            text = "خلص ومنزلتش أشتريه، قلت يعني الضغط كويس." 
+        intervals [13]:
+            xmin = 50.525 
+            xmax = 56.61 
+            text = "" 
+        intervals [14]:
+            xmin = 56.61 
+            xmax = 58.432 
+            text = "آه كنت باخده كل يوم الصبح." 
+        intervals [15]:
+            xmin = 58.432 
+            xmax = 62.31 
+            text = "" 
+        intervals [16]:
+            xmin = 62.31 
+            xmax = 64.02 
+            text = "5 مللي على ما أظن." 
+        intervals [17]:
+            xmin = 64.02 
+            xmax = 68.96 
+            text = "" 
+        intervals [18]:
+            xmin = 68.96 
+            xmax = 70.844 
+            text = "لا الحمد لله، مفيش وجع في صدري." 
+        intervals [19]:
+            xmin = 70.844 
+            xmax = 78.02 
+            text = "" 
+        intervals [20]:
+            xmin = 78.02 
+            xmax = 79.567 
+            text = "لا، مفيش حاجة من دي." 
+        intervals [21]:
+            xmin = 79.567 
+            xmax = 83.7 
+            text = "" 
+        intervals [22]:
+            xmin = 83.7 
+            xmax = 84.899 
+            text = "لا، الضغط بس." 
+        intervals [23]:
+            xmin = 84.899 
+            xmax = 88.41 
+            text = "" 
+        intervals [24]:
+            xmin = 88.41 
+            xmax = 90.038 
+            text = "لا، معنديش حساسية." 
+        intervals [25]:
+            xmin = 90.038 
+            xmax = 92.67 
+            text = "" 
+        intervals [26]:
+            xmin = 92.67 
+            xmax = 94.128 
+            text = "آه، علبة في اليوم." 
+        intervals [27]:
+            xmin = 94.128 
+            xmax = 98.8 
+            text = "" 
+        intervals [28]:
+            xmin = 98.8 
+            xmax = 101.066 
+            text = "آه بصراحة بحب الأكل المملح والمخللات." 
+        intervals [29]:
+            xmin = 101.066 
+            xmax = 104.167 
+            text = "" 
+        intervals [30]:
+            xmin = 104.167 
+            xmax = 106.296 
+            text = "لا خالص، الشغل كله قاعد على المكتب." 
+        intervals [31]:
+            xmin = 106.296 
+            xmax = 111.257 
+            text = "" 
+        intervals [32]:
+            xmin = 111.257 
+            xmax = 115.284 
+            text = "والدي الله يرحمه جاتله جلطة في المخ وهو عنده 65 سنة." 
+        intervals [33]:
+            xmin = 115.284 
+            xmax = 182.132 
+            text = "" 
+        intervals [34]:
+            xmin = 182.132 
+            xmax = 183.311 
+            text = "يعني الموضوع خطير؟" 
+        intervals [35]:
+            xmin = 183.311 
+            xmax = 200.642 
+            text = "" 
+        intervals [36]:
+            xmin = 200.642 
+            xmax = 202.021 
+            text = "الاتنين مع بعض؟" 
+        intervals [37]:
+            xmin = 202.021 
+            xmax = 211.832 
+            text = "" 
+        intervals [38]:
+            xmin = 211.832 
+            xmax = 213.434 
+            text = "السجاير صعبة شوية، بس هحاول." 
+        intervals [39]:
+            xmin = 213.434 
+            xmax = 234.522 
+            text = "" 
+        intervals [40]:
+            xmin = 234.522 
+            xmax = 237.075 
+            text = "حاضر. هو أنا لازم آخد الدوا ده على طول؟" 
+        intervals [41]:
+            xmin = 237.075 
+            xmax = 248.293 
+            text = "" 
+        intervals [42]:
+            xmin = 248.293 
+            xmax = 249.275 
+            text = "حاضر يا دكتور." 
+        intervals [43]:
+            xmin = 249.275 
+            xmax = 259.523 
+            text = "" 
+        intervals [44]:
+            xmin = 259.523 
+            xmax = 261.38 
+            text = "إن شاء الله. شكرا يا دكتور." 
+        intervals [45]:
+            xmin = 261.38 
+            xmax = 266.31 
+            text = "" 
