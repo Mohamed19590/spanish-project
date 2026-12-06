@@ -25,6 +25,7 @@ spanish-project/
 ├── case_cards/                # 8 fictional cases: patient brief + doctor brief (.md) and reference fields (.json)
 ├── audio/                     # recordings, NOT committed to Git (see audio/README.md)
 ├── transcripts/               # verbatim TextGrid transcripts, one file per speaker (PriMock57 style)
+│   └── synthetic/             # SYNTHETIC full-length transcripts for all 24 consultations (for testing only)
 ├── notes/                     # reference clinical notes written by the doctor who played each case (JSON)
 ├── fields/                    # verified reference structured fields per recording (JSON)
 ├── consultation_checklists/   # recording-day checklist

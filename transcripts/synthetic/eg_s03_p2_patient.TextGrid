@@ -1,0 +1,122 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 174.41 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 174.41 
+        intervals: size = 27 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 4.58 
+            text = "" 
+        intervals [2]:
+            xmin = 4.58 
+            xmax = 8.4 
+            text = "أهلا يا دكتور. عندي إسهال جامد من <UNSURE>امبارح، ومغص.</UNSURE>" 
+        intervals [3]:
+            xmin = 8.4 
+            xmax = 11.83 
+            text = "" 
+        intervals [4]:
+            xmin = 11.83 
+            xmax = 15.75 
+            text = "بص يا دكتور، حوالي 6 مرات، زي المية كده." 
+        intervals [5]:
+            xmin = 15.75 
+            xmax = 18.88 
+            text = "" 
+        intervals [6]:
+            xmin = 18.88 
+            xmax = 20.37 
+            text = "لا، مفيش دم." 
+        intervals [7]:
+            xmin = 20.37 
+            xmax = 22.67 
+            text = "" 
+        intervals [8]:
+            xmin = 22.67 
+            xmax = 25.22 
+            text = "آه رجعت مرتين، وحاسس بسخونية خفيفة." 
+        intervals [9]:
+            xmin = 25.22 
+            xmax = 27.67 
+            text = "" 
+        intervals [10]:
+            xmin = 27.67 
+            xmax = 32.56 
+            text = "آه، أكلت فول وطعمية من عربية في الشارع أول امبارح بالليل." 
+        intervals [11]:
+            xmin = 32.56 
+            xmax = 35.56 
+            text = "" 
+        intervals [12]:
+            xmin = 35.56 
+            xmax = 39.69 
+            text = "آه بشرب شوية، بس البول أقل من العادي." 
+        intervals [13]:
+            xmin = 39.69 
+            xmax = 42.44 
+            text = "" 
+        intervals [14]:
+            xmin = 42.44 
+            xmax = 45.42 
+            text = "والله في بطني كلها، بييجي ويروح." 
+        intervals [15]:
+            xmin = 45.42 
+            xmax = 49.35 
+            text = "" 
+        intervals [16]:
+            xmin = 49.35 
+            xmax = 50.5 
+            text = "لا خالص." 
+        intervals [17]:
+            xmin = 50.5 
+            xmax = 52.95 
+            text = "" 
+        intervals [18]:
+            xmin = 52.95 
+            xmax = 55.2 
+            text = "آه، Flagyl. بيعملي هرش وترجيع." 
+        intervals [19]:
+            xmin = 55.2 
+            xmax = 113.27 
+            text = "" 
+        intervals [20]:
+            xmin = 113.27 
+            xmax = 114.71 
+            text = "طب أعمل إيه؟" 
+        intervals [21]:
+            xmin = 114.71 
+            xmax = 136.97 
+            text = "" 
+        intervals [22]:
+            xmin = 136.97 
+            xmax = 139.2 
+            text = "يعني مش هتكتب لي Flagyl؟" 
+        intervals [23]:
+            xmin = 139.2 
+            xmax = 146.36 
+            text = "" 
+        intervals [24]:
+            xmin = 146.36 
+            xmax = 150.17 
+            text = "هو يا دكتور ممكن إجازة من <UNSURE>الشغل يومين؟</UNSURE>" 
+        intervals [25]:
+            xmin = 150.17 
+            xmax = 167.43 
+            text = "" 
+        intervals [26]:
+            xmin = 167.43 
+            xmax = 169.55 
+            text = "حاضر، شكرا يا دكتور." 
+        intervals [27]:
+            xmin = 169.55 
+            xmax = 174.41 
+            text = "" 

@@ -1,0 +1,210 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 203.24 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Doctor" 
+        xmin = 0 
+        xmax = 203.24 
+        intervals: size = 49 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 2.08 
+            text = "" 
+        intervals [2]:
+            xmin = 2.08 
+            xmax = 3.94 
+            text = "صباح الخير، اتفضلي. خير؟" 
+        intervals [3]:
+            xmin = 3.94 
+            xmax = 9.03 
+            text = "" 
+        intervals [4]:
+            xmin = 9.03 
+            xmax = 11.85 
+            text = "Okay، عندك asthma من قبل كده؟" 
+        intervals [5]:
+            xmin = 11.85 
+            xmax = 15.0 
+            text = "" 
+        intervals [6]:
+            xmin = 15.0 
+            xmax = 17.77 
+            text = "دخلتي عناية مركزة قبل كده بسببه؟" 
+        intervals [7]:
+            xmin = 17.77 
+            xmax = 20.72 
+            text = "" 
+        intervals [8]:
+            xmin = 20.72 
+            xmax = 23.97 
+            text = "Okay، إيه اللي بدأ الموضوع المرة دي؟" 
+        intervals [9]:
+            xmin = 23.97 
+            xmax = 28.9 
+            text = "" 
+        intervals [10]:
+            xmin = 28.9 
+            xmax = 30.42 
+            text = "الكحة بتصحيكي بالليل؟" 
+        intervals [11]:
+            xmin = 30.42 
+            xmax = 34.21 
+            text = "" 
+        intervals [12]:
+            xmin = 34.21 
+            xmax = 35.59 
+            text = "بتستخدمي إيه دلوقتي؟" 
+        intervals [13]:
+            xmin = 35.59 
+            xmax = 41.28 
+            text = "" 
+        intervals [14]:
+            xmin = 41.28 
+            xmax = 42.41 
+            text = "وبخاخة وقائية؟" 
+        intervals [15]:
+            xmin = 42.41 
+            xmax = 45.17 
+            text = "" 
+        intervals [16]:
+            xmin = 45.17 
+            xmax = 46.25 
+            text = "فيه سخونية؟" 
+        intervals [17]:
+            xmin = 46.25 
+            xmax = 48.99 
+            text = "" 
+        intervals [18]:
+            xmin = 48.99 
+            xmax = 51.62 
+            text = "طيب، عندك حساسية من أي دوا؟" 
+        intervals [19]:
+            xmin = 51.62 
+            xmax = 55.66 
+            text = "" 
+        intervals [20]:
+            xmin = 55.66 
+            xmax = 58.26 
+            text = "ده مهم جدا. طيب خليني أكشف." 
+        intervals [21]:
+            xmin = 58.26 
+            xmax = 82.17 
+            text = "" 
+        intervals [22]:
+            xmin = 82.17 
+            xmax = 90.84 
+            text = "Okay، ال SpO2 95، respiratory rate 22، heart rate 100، temperature 37، وال peak flow 300، وال predicted حوالي 420." 
+        intervals [23]:
+            xmin = 90.84 
+            xmax = 112.82 
+            text = "" 
+        intervals [24]:
+            xmin = 112.82 
+            xmax = 118.17 
+            text = "فيه bilateral expiratory wheeze، بتتكلمي full sentences، و no accessory muscle use." 
+        intervals [25]:
+            xmin = 118.17 
+            xmax = 118.67 
+            text = "" 
+        intervals [26]:
+            xmin = 118.67 
+            xmax = 122.5 
+            text = "الربو عندك uncontrolled، وعندك mild exacerbation من البرد والتراب." 
+        intervals [27]:
+            xmin = 122.5 
+            xmax = 123.08 
+            text = "" 
+        intervals [28]:
+            xmin = 123.08 
+            xmax = 128.71 
+            text = "هنبدأ بخاخة وقائية، Seretide Diskus 250 على 50، استنشاق مرتين في اليوم، وتغسلي بقك بعدها." 
+        intervals [29]:
+            xmin = 128.71 
+            xmax = 129.19 
+            text = "" 
+        intervals [30]:
+            xmin = 129.19 
+            xmax = 131.89 
+            text = "و Ventolin كملي عليه، بختين وقت اللزوم." 
+        intervals [31]:
+            xmin = 131.89 
+            xmax = 132.22 
+            text = "" 
+        intervals [32]:
+            xmin = 132.22 
+            xmax = 136.96 
+            text = "و Prednisolone 40 مللي، مرة واحدة في اليوم لمدة 5 أيام." 
+        intervals [33]:
+            xmin = 136.96 
+            xmax = 137.85 
+            text = "" 
+        intervals [34]:
+            xmin = 137.85 
+            xmax = 139.58 
+            text = "وريني بتاخدي البخاخة إزاي." 
+        intervals [35]:
+            xmin = 139.58 
+            xmax = 158.94 
+            text = "" 
+        intervals [36]:
+            xmin = 158.94 
+            xmax = 164.07 
+            text = "كويس، بس طلعي النفس كله الأول، وبعدين اسحبي جامد، واكتمي نفسك 10 ثواني." 
+        intervals [37]:
+            xmin = 164.07 
+            xmax = 164.81 
+            text = "" 
+        intervals [38]:
+            xmin = 164.81 
+            xmax = 167.46 
+            text = "وهديكي asthma action plan تمشي عليها." 
+        intervals [39]:
+            xmin = 167.46 
+            xmax = 168.16 
+            text = "" 
+        intervals [40]:
+            xmin = 168.16 
+            xmax = 174.96 
+            text = "وابعدي عن الأسبرين، وكمان Brufen و Cataflam، لأنهم من نفس العيلة. وقللي التراب على قد ما تقدري." 
+        intervals [41]:
+            xmin = 174.96 
+            xmax = 179.89 
+            text = "" 
+        intervals [42]:
+            xmin = 179.89 
+            xmax = 187.3 
+            text = "الوقائية هتفضلي عليها فترة، ولما الربو يتظبط ممكن نقلل الجرعة بالتدريج. وال Ventolin يبقى وقت اللزوم بس." 
+        intervals [43]:
+            xmin = 187.3 
+            xmax = 187.71 
+            text = "" 
+        intervals [44]:
+            xmin = 187.71 
+            xmax = 190.13 
+            text = "وتيجي لي follow-up بعد أسبوع." 
+        intervals [45]:
+            xmin = 190.13 
+            xmax = 190.76 
+            text = "" 
+        intervals [46]:
+            xmin = 190.76 
+            xmax = 196.82 
+            text = "ولو مش قادرة تكملي جملة، أو شفايفك زرقت، أو ال Ventolin مش بيفرق، تروحي الطوارئ فورا." 
+        intervals [47]:
+            xmin = 196.82 
+            xmax = 200.01 
+            text = "" 
+        intervals [48]:
+            xmin = 200.01 
+            xmax = 201.89 
+            text = "Okay، العفو، ألف سلامة." 
+        intervals [49]:
+            xmin = 201.89 
+            xmax = 203.24 
+            text = "" 

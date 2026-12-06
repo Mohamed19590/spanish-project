@@ -1,0 +1,106 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 183.49 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 183.49 
+        intervals: size = 23 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 4.1 
+            text = "" 
+        intervals [2]:
+            xmin = 4.1 
+            xmax = 8.47 
+            text = "يعني أهلا يا دكتور. ضهري واجعني جدا من تحت." 
+        intervals [3]:
+            xmin = 8.47 
+            xmax = 11.25 
+            text = "" 
+        intervals [4]:
+            xmin = 11.25 
+            xmax = 15.54 
+            text = "من 4 أيام، شلت شيكارة أسمنت، ومن ساعتها ضهري واجعني." 
+        intervals [5]:
+            xmin = 15.54 
+            xmax = 19.72 
+            text = "" 
+        intervals [6]:
+            xmin = 19.72 
+            xmax = 20.94 
+            text = "7 كده." 
+        intervals [7]:
+            xmin = 20.94 
+            xmax = 24.23 
+            text = "" 
+        intervals [8]:
+            xmin = 24.23 
+            xmax = 25.75 
+            text = "مع الحركة والوطي." 
+        intervals [9]:
+            xmin = 25.75 
+            xmax = 30.27 
+            text = "" 
+        intervals [10]:
+            xmin = 30.27 
+            xmax = 33.68 
+            text = "لا، الوجع في ضهري بس، ومفيش تنميل." 
+        intervals [11]:
+            xmin = 33.68 
+            xmax = 36.27 
+            text = "" 
+        intervals [12]:
+            xmin = 36.27 
+            xmax = 37.41 
+            text = "آه عاديين." 
+        intervals [13]:
+            xmin = 37.41 
+            xmax = 40.35 
+            text = "" 
+        intervals [14]:
+            xmin = 40.35 
+            xmax = 41.78 
+            text = "لا، ولا حاجة." 
+        intervals [15]:
+            xmin = 41.78 
+            xmax = 45.9 
+            text = "" 
+        intervals [16]:
+            xmin = 45.9 
+            xmax = 48.08 
+            text = "لا، ولا حاجة خالص." 
+        intervals [17]:
+            xmin = 48.08 
+            xmax = 130.21 
+            text = "" 
+        intervals [18]:
+            xmin = 130.21 
+            xmax = 134.83 
+            text = "هو أنا محتاج أعمل رنين؟ أنا خايف يكون غضروف." 
+        intervals [19]:
+            xmin = 134.83 
+            xmax = 157.74 
+            text = "" 
+        intervals [20]:
+            xmin = 157.74 
+            xmax = 160.51 
+            text = "طب والشغل يا دكتور؟ ممكن إجازة؟" 
+        intervals [21]:
+            xmin = 160.51 
+            xmax = 178.03 
+            text = "" 
+        intervals [22]:
+            xmin = 178.03 
+            xmax = 180.23 
+            text = "حاضر يا دكتور، ربنا يخليك." 
+        intervals [23]:
+            xmin = 180.23 
+            xmax = 183.49 
+            text = "" 

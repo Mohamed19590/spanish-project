@@ -1,0 +1,284 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 186.41 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Doctor" 
+        xmin = 0 
+        xmax = 186.41 
+        intervals: size = 43 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 2.23 
+            text = "" 
+        intervals [2]:
+            xmin = 2.23 
+            xmax = 4.94 
+            text = "صباح الخير يا ريس، اتفضل. خير؟" 
+        intervals [3]:
+            xmin = 4.94 
+            xmax = 9.38 
+            text = "" 
+        intervals [4]:
+            xmin = 9.38 
+            xmax = 11.36 
+            text = "من إمتى؟ وحصل إيه؟" 
+        intervals [5]:
+            xmin = 11.36 
+            xmax = 16.72 
+            text = "" 
+        intervals [6]:
+            xmin = 16.72 
+            xmax = 19.96 
+            text = "لو من 1 ل 10، الوجع كام؟" 
+        intervals [7]:
+            xmin = 19.96 
+            xmax = 22.34 
+            text = "" 
+        intervals [8]:
+            xmin = 22.34 
+            xmax = 23.81 
+            text = "بيزيد مع إيه؟" 
+        intervals [9]:
+            xmin = 23.81 
+            xmax = 26.56 
+            text = "" 
+        intervals [10]:
+            xmin = 26.56 
+            xmax = 30.21 
+            text = "الوجع بينزل في رجلك؟ فيه تنميل أو ضعف؟" 
+        intervals [11]:
+            xmin = 30.21 
+            xmax = 35.31 
+            text = "" 
+        intervals [12]:
+            xmin = 35.31 
+            xmax = 36.76 
+            text = "البول والبراز عاديين؟" 
+        intervals [13]:
+            xmin = 36.76 
+            xmax = 39.23 
+            text = "" 
+        intervals [14]:
+            xmin = 39.23 
+            xmax = 40.93 
+            text = "فيه سخونية؟ وزنك نزل؟" 
+        intervals [15]:
+            xmin = 40.93 
+            xmax = 43.61 
+            text = "" 
+        intervals [16]:
+            xmin = 43.61 
+            xmax = 46.13 
+            text = "عندك أمراض مزمنة؟ بتاخد أدوية؟ حساسية؟" 
+        intervals [17]:
+            xmin = 46.13 
+            xmax = 49.45 
+            text = "" 
+        intervals [18]:
+            xmin = 49.45 
+            xmax = 52.48 
+            text = "طيب نام على السرير كده، خليني أكشف." 
+        intervals [19]:
+            xmin = 52.48 
+            xmax = 87.94 
+            text = "" 
+        intervals [20]:
+            xmin = 87.94 
+            xmax = 92.74 
+            text = "طيب، ال BP 130 على 85، heart rate 78، و temperature 36.8." 
+        intervals [21]:
+            xmin = 92.74 
+            xmax = 119.95 
+            text = "" 
+        intervals [22]:
+            xmin = 119.95 
+            xmax = 129.88 
+            text = "فيه paraspinal muscle spasm و tenderness عند L4-L5، ال straight leg raise negative على الناحيتين، وال power وال reflexes وال sensation normal في الرجلين." 
+        intervals [23]:
+            xmin = 129.88 
+            xmax = 130.46 
+            text = "" 
+        intervals [24]:
+            xmin = 130.46 
+            xmax = 134.33 
+            text = "ده mechanical low back pain، ومفيش أي علامات خطر." 
+        intervals [25]:
+            xmin = 134.33 
+            xmax = 139.7 
+            text = "" 
+        intervals [26]:
+            xmin = 139.7 
+            xmax = 144.07 
+            text = "لا، مش محتاج رنين دلوقتي. مفيش تنميل ولا ضعف، ده من العضلات." 
+        intervals [27]:
+            xmin = 144.07 
+            xmax = 144.74 
+            text = "" 
+        intervals [28]:
+            xmin = 144.74 
+            xmax = 149.12 
+            text = "هتاخد Cataflam 50، حباية مرتين في اليوم بعد الأكل، لمدة 5 أيام." 
+        intervals [29]:
+            xmin = 149.12 
+            xmax = 149.38 
+            text = "" 
+        intervals [30]:
+            xmin = 149.38 
+            xmax = 153.36 
+            text = "و Voltaren Emulgel، تدهن منه 3 مرات في اليوم." 
+        intervals [31]:
+            xmin = 153.36 
+            xmax = 153.68 
+            text = "" 
+        intervals [32]:
+            xmin = 153.68 
+            xmax = 155.94 
+            text = "وحط كمادات دافية على ضهرك." 
+        intervals [33]:
+            xmin = 155.94 
+            xmax = 156.19 
+            text = "" 
+        intervals [34]:
+            xmin = 156.19 
+            xmax = 160.97 
+            text = "متنامش على طول، اتحرك عادي، بس متشيلش حاجة تقيلة لمدة أسبوعين." 
+        intervals [35]:
+            xmin = 160.97 
+            xmax = 165.42 
+            text = "" 
+        intervals [36]:
+            xmin = 165.42 
+            xmax = 167.72 
+            text = "آه، هكتب لك إجازة 3 أيام." 
+        intervals [37]:
+            xmin = 167.72 
+            xmax = 168.52 
+            text = "" 
+        intervals [38]:
+            xmin = 168.52 
+            xmax = 171.34 
+            text = "ولو ما اتحسنتش بعد أسبوعين، هحولك physiotherapy." 
+        intervals [39]:
+            xmin = 171.34 
+            xmax = 171.89 
+            text = "" 
+        intervals [40]:
+            xmin = 171.89 
+            xmax = 180.07 
+            text = "Okay، ولو حسيت بضعف في رجلك، أو تنميل في المنطقة اللي بتقعد عليها، أو مش قادر تعمل بول أو براز، تيجي الطوارئ فورا." 
+        intervals [41]:
+            xmin = 180.07 
+            xmax = 183.72 
+            text = "" 
+        intervals [42]:
+            xmin = 183.72 
+            xmax = 185.13 
+            text = "العفو، ألف سلامة." 
+        intervals [43]:
+            xmin = 185.13 
+            xmax = 186.41 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 186.41 
+        intervals: size = 23 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 5.52 
+            text = "" 
+        intervals [2]:
+            xmin = 5.52 
+            xmax = 8.84 
+            text = "أهلا يا دكتور. ضهري واجعني جدا من تحت." 
+        intervals [3]:
+            xmin = 8.84 
+            xmax = 11.62 
+            text = "" 
+        intervals [4]:
+            xmin = 11.62 
+            xmax = 16.12 
+            text = "من 4 أيام، شلت شيكارة أسمنت، ومن ساعتها ضهري واجعني." 
+        intervals [5]:
+            xmin = 16.12 
+            xmax = 20.62 
+            text = "" 
+        intervals [6]:
+            xmin = 20.62 
+            xmax = 21.86 
+            text = "7 كده." 
+        intervals [7]:
+            xmin = 21.86 
+            xmax = 24.48 
+            text = "" 
+        intervals [8]:
+            xmin = 24.48 
+            xmax = 25.98 
+            text = "مع الحركة والوطي." 
+        intervals [9]:
+            xmin = 25.98 
+            xmax = 31.01 
+            text = "" 
+        intervals [10]:
+            xmin = 31.01 
+            xmax = 34.65 
+            text = "لا، الوجع في ضهري بس، ومفيش تنميل." 
+        intervals [11]:
+            xmin = 34.65 
+            xmax = 37.31 
+            text = "" 
+        intervals [12]:
+            xmin = 37.31 
+            xmax = 38.55 
+            text = "آه عاديين." 
+        intervals [13]:
+            xmin = 38.55 
+            xmax = 41.67 
+            text = "" 
+        intervals [14]:
+            xmin = 41.67 
+            xmax = 43.36 
+            text = "لا، ولا حاجة." 
+        intervals [15]:
+            xmin = 43.36 
+            xmax = 46.68 
+            text = "" 
+        intervals [16]:
+            xmin = 46.68 
+            xmax = 48.85 
+            text = "لا، ولا حاجة خالص." 
+        intervals [17]:
+            xmin = 48.85 
+            xmax = 135.17 
+            text = "" 
+        intervals [18]:
+            xmin = 135.17 
+            xmax = 138.85 
+            text = "هو أنا محتاج أعمل رنين؟ أنا خايف يكون غضروف." 
+        intervals [19]:
+            xmin = 138.85 
+            xmax = 161.59 
+            text = "" 
+        intervals [20]:
+            xmin = 161.59 
+            xmax = 164.65 
+            text = "طب والشغل يا دكتور؟ ممكن إجازة؟" 
+        intervals [21]:
+            xmin = 164.65 
+            xmax = 180.42 
+            text = "" 
+        intervals [22]:
+            xmin = 180.42 
+            xmax = 182.99 
+            text = "حاضر يا دكتور، ربنا يخليك." 
+        intervals [23]:
+            xmin = 182.99 
+            xmax = 186.41 
+            text = "" 

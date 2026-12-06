@@ -1,0 +1,98 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 133.41 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 133.41 
+        intervals: size = 21 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 4.51 
+            text = "" 
+        intervals [2]:
+            xmin = 4.51 
+            xmax = 8.21 
+            text = "أهلا يا دكتور. زوري واجعني جدا ومش قادرة أبلع." 
+        intervals [3]:
+            xmin = 8.21 
+            xmax = 10.45 
+            text = "" 
+        intervals [4]:
+            xmin = 10.45 
+            xmax = 11.94 
+            text = "والله من يومين." 
+        intervals [5]:
+            xmin = 11.94 
+            xmax = 14.38 
+            text = "" 
+        intervals [6]:
+            xmin = 14.38 
+            xmax = 17.55 
+            text = "آه، قستها في البيت كانت 38.8." 
+        intervals [7]:
+            xmin = 17.55 
+            xmax = 20.32 
+            text = "" 
+        intervals [8]:
+            xmin = 20.32 
+            xmax = 22.58 
+            text = "لا، مفيش كحة ولا رشح." 
+        intervals [9]:
+            xmin = 22.58 
+            xmax = 25.64 
+            text = "" 
+        intervals [10]:
+            xmin = 25.64 
+            xmax = 27.87 
+            text = "آه، مرتين السنة اللي فاتت." 
+        intervals [11]:
+            xmin = 27.87 
+            xmax = 30.41 
+            text = "" 
+        intervals [12]:
+            xmin = 30.41 
+            xmax = 38.81 
+            text = "أخدت Augmentin مرة، بس شفايفي ورمت وطلع لي هرش في جسمي كله. فأنا عندي حساسية من البنسلين." 
+        intervals [13]:
+            xmin = 38.81 
+            xmax = 45.4 
+            text = "" 
+        intervals [14]:
+            xmin = 45.4 
+            xmax = 46.48 
+            text = "لا خالص." 
+        intervals [15]:
+            xmin = 46.48 
+            xmax = 87.2 
+            text = "" 
+        intervals [16]:
+            xmin = 87.2 
+            xmax = 89.02 
+            text = "3 أيام بس تكفي؟" 
+        intervals [17]:
+            xmin = 89.02 
+            xmax = 104.09 
+            text = "" 
+        intervals [18]:
+            xmin = 104.09 
+            xmax = 107.83 
+            text = "عندي امتحانات الأسبوع الجاي. هقدر أذاكر وأنزل الامتحان؟" 
+        intervals [19]:
+            xmin = 107.83 
+            xmax = 128.62 
+            text = "" 
+        intervals [20]:
+            xmin = 128.62 
+            xmax = 130.55 
+            text = "حاضر، شكرا يا دكتور." 
+        intervals [21]:
+            xmin = 130.55 
+            xmax = 133.41 
+            text = "" 

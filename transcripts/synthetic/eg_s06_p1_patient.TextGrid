@@ -1,0 +1,114 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 190.79 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 190.79 
+        intervals: size = 25 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 5.05 
+            text = "" 
+        intervals [2]:
+            xmin = 5.05 
+            xmax = 10.27 
+            text = "أهلا يا دكتور. عندي حرقان ووجع هنا فوق السرة من شهرين." 
+        intervals [3]:
+            xmin = 10.27 
+            xmax = 12.93 
+            text = "" 
+        intervals [4]:
+            xmin = 12.93 
+            xmax = 17.19 
+            text = "لما بجوع بيزيد، وبعد الأكل بيهدى شوية. وعندي نفخة." 
+        intervals [5]:
+            xmin = 17.19 
+            xmax = 20.41 
+            text = "" 
+        intervals [6]:
+            xmin = 20.41 
+            xmax = 26.77 
+            text = "باخد Cataflam، 3 أو 4 مرات في الأسبوع، عشان ضهري بيوجعني من السواقة." 
+        intervals [7]:
+            xmin = 26.77 
+            xmax = 28.93 
+            text = "" 
+        intervals [8]:
+            xmin = 28.93 
+            xmax = 30.86 
+            text = "ساعات باخد Gaviscon شراب." 
+        intervals [9]:
+            xmin = 30.86 
+            xmax = 33.69 
+            text = "" 
+        intervals [10]:
+            xmin = 33.69 
+            xmax = 38.61 
+            text = "آه، عملت تحليل براز لجرثومة المعدة وطلع إيجابي. النتيجة أهي." 
+        intervals [11]:
+            xmin = 38.61 
+            xmax = 45.54 
+            text = "" 
+        intervals [12]:
+            xmin = 45.54 
+            xmax = 46.73 
+            text = "لا خالص." 
+        intervals [13]:
+            xmin = 46.73 
+            xmax = 50.01 
+            text = "" 
+        intervals [14]:
+            xmin = 50.01 
+            xmax = 53.63 
+            text = "لا، وزني زي ما هو، والأكل بينزل عادي." 
+        intervals [15]:
+            xmin = 53.63 
+            xmax = 56.81 
+            text = "" 
+        intervals [16]:
+            xmin = 56.81 
+            xmax = 58.87 
+            text = "بشرب شيشة، وشاي كتير." 
+        intervals [17]:
+            xmin = 58.87 
+            xmax = 61.7 
+            text = "" 
+        intervals [18]:
+            xmin = 61.7 
+            xmax = 62.42 
+            text = "لا." 
+        intervals [19]:
+            xmin = 62.42 
+            xmax = 141.43 
+            text = "" 
+        intervals [20]:
+            xmin = 141.43 
+            xmax = 143.46 
+            text = "دول كلهم مع بعض؟" 
+        intervals [21]:
+            xmin = 143.46 
+            xmax = 158.82 
+            text = "" 
+        intervals [22]:
+            xmin = 158.82 
+            xmax = 163.15 
+            text = "طب وجع ضهري آخد له إيه بدل ال Cataflam؟" 
+        intervals [23]:
+            xmin = 163.15 
+            xmax = 185.55 
+            text = "" 
+        intervals [24]:
+            xmin = 185.55 
+            xmax = 187.73 
+            text = "حاضر يا دكتور، شكرا." 
+        intervals [25]:
+            xmin = 187.73 
+            xmax = 190.79 
+            text = "" 

@@ -1,0 +1,114 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 192.52 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 192.52 
+        intervals: size = 25 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 4.46 
+            text = "" 
+        intervals [2]:
+            xmin = 4.46 
+            xmax = 8.69 
+            text = "أهلا يا دكتور. صدري مكتوم وبنهج بقالي 5 أيام." 
+        intervals [3]:
+            xmin = 8.69 
+            xmax = 12.41 
+            text = "" 
+        intervals [4]:
+            xmin = 12.41 
+            xmax = 14.31 
+            text = "آه، من وأنا صغيرة." 
+        intervals [5]:
+            xmin = 14.31 
+            xmax = 17.46 
+            text = "" 
+        intervals [6]:
+            xmin = 17.46 
+            xmax = 19.35 
+            text = "لا، عمري ما دخلت." 
+        intervals [7]:
+            xmin = 19.35 
+            xmax = 22.93 
+            text = "" 
+        intervals [8]:
+            xmin = 22.93 
+            xmax = 27.56 
+            text = "آه، خدت دور برد، وبعدين نضفت البيت والتراب زود الموضوع." 
+        intervals [9]:
+            xmin = 27.56 
+            xmax = 30.37 
+            text = "" 
+        intervals [10]:
+            xmin = 30.37 
+            xmax = 33.26 
+            text = "آه، حوالي 3 مرات في الأسبوع." 
+        intervals [11]:
+            xmin = 33.26 
+            xmax = 36.59 
+            text = "" 
+        intervals [12]:
+            xmin = 36.59 
+            xmax = 40.97 
+            text = "بخاخة Ventolin، بستخدمها 4 أو 5 مرات في اليوم." 
+        intervals [13]:
+            xmin = 40.97 
+            xmax = 43.7 
+            text = "" 
+        intervals [14]:
+            xmin = 43.7 
+            xmax = 45.42 
+            text = "لا، Ventolin بس." 
+        intervals [15]:
+            xmin = 45.42 
+            xmax = 47.49 
+            text = "" 
+        intervals [16]:
+            xmin = 47.49 
+            xmax = 49.03 
+            text = "لا، دلوقتي مفيش." 
+        intervals [17]:
+            xmin = 49.03 
+            xmax = 52.28 
+            text = "" 
+        intervals [18]:
+            xmin = 52.28 
+            xmax = 54.54 
+            text = "آه، الأسبرين. بيعملي أزمة ونهجان." 
+        intervals [19]:
+            xmin = 54.54 
+            xmax = 146.86 
+            text = "" 
+        intervals [20]:
+            xmin = 146.86 
+            xmax = 147.56 
+            text = "كده؟" 
+        intervals [21]:
+            xmin = 147.56 
+            xmax = 165.86 
+            text = "" 
+        intervals [22]:
+            xmin = 165.86 
+            xmax = 169.65 
+            text = "هو أنا هفضل على البخاخة دي على طول؟" 
+        intervals [23]:
+            xmin = 169.65 
+            xmax = 187.44 
+            text = "" 
+        intervals [24]:
+            xmin = 187.44 
+            xmax = 189.48 
+            text = "حاضر، شكرا يا دكتور." 
+        intervals [25]:
+            xmin = 189.48 
+            xmax = 192.52 
+            text = "" 

@@ -1,0 +1,106 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 168.02 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 168.02 
+        intervals: size = 23 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 4.98 
+            text = "" 
+        intervals [2]:
+            xmin = 4.98 
+            xmax = 10.69 
+            text = "أهلا يا دكتور. عندي حرقان جامد وأنا بعمل بول، وبدخل الحمام كل شوية." 
+        intervals [3]:
+            xmin = 10.69 
+            xmax = 12.82 
+            text = "" 
+        intervals [4]:
+            xmin = 12.82 
+            xmax = 13.98 
+            text = "من يومين." 
+        intervals [5]:
+            xmin = 13.98 
+            xmax = 16.75 
+            text = "" 
+        intervals [6]:
+            xmin = 16.75 
+            xmax = 19.18 
+            text = "وجع خفيف كده تحت السرة." 
+        intervals [7]:
+            xmin = 19.18 
+            xmax = 23.6 
+            text = "" 
+        intervals [8]:
+            xmin = 23.6 
+            xmax = 27.06 
+            text = "لا، مفيش سخونية ولا وجع في الجنب." 
+        intervals [9]:
+            xmin = 27.06 
+            xmax = 30.63 
+            text = "" 
+        intervals [10]:
+            xmin = 30.63 
+            xmax = 31.33 
+            text = "لا." 
+        intervals [11]:
+            xmin = 31.33 
+            xmax = 34.15 
+            text = "" 
+        intervals [12]:
+            xmin = 34.15 
+            xmax = 38.0 
+            text = "والله من أسبوعين، وأنا مركبة لولب، ومش حامل." 
+        intervals [13]:
+            xmin = 38.0 
+            xmax = 41.38 
+            text = "" 
+        intervals [14]:
+            xmin = 41.38 
+            xmax = 46.71 
+            text = "آه، مرة السنة اللي فاتت، وأخدت مضاد حيوي مش فاكرة اسمه." 
+        intervals [15]:
+            xmin = 46.71 
+            xmax = 50.8 
+            text = "" 
+        intervals [16]:
+            xmin = 50.8 
+            xmax = 52.49 
+            text = "لا، ولا حاجة." 
+        intervals [17]:
+            xmin = 52.49 
+            xmax = 136.69 
+            text = "" 
+        intervals [18]:
+            xmin = 136.69 
+            xmax = 139.27 
+            text = "هو ده من قلة شرب المية؟" 
+        intervals [19]:
+            xmin = 139.27 
+            xmax = 146.75 
+            text = "" 
+        intervals [20]:
+            xmin = 146.75 
+            xmax = 150.85 
+            text = "آه، أنا فعلا في المدرسة مش بشرب كتير." 
+        intervals [21]:
+            xmin = 150.85 
+            xmax = 163.57 
+            text = "" 
+        intervals [22]:
+            xmin = 163.57 
+            xmax = 164.77 
+            text = "حاضر، متشكرة." 
+        intervals [23]:
+            xmin = 164.77 
+            xmax = 168.02 
+            text = "" 

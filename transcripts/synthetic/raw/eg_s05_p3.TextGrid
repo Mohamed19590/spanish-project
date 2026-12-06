@@ -1,0 +1,276 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 168.02 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Doctor" 
+        xmin = 0 
+        xmax = 168.02 
+        intervals: size = 41 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 1.83 
+            text = "" 
+        intervals [2]:
+            xmin = 1.83 
+            xmax = 4.19 
+            text = "تمام، اتفضلي يا أستاذة. خير؟" 
+        intervals [3]:
+            xmin = 4.19 
+            xmax = 11.23 
+            text = "" 
+        intervals [4]:
+            xmin = 11.23 
+            xmax = 12.28 
+            text = "من إمتى؟" 
+        intervals [5]:
+            xmin = 12.28 
+            xmax = 14.64 
+            text = "" 
+        intervals [6]:
+            xmin = 14.64 
+            xmax = 16.44 
+            text = "فيه وجع في بطنك؟" 
+        intervals [7]:
+            xmin = 16.44 
+            xmax = 19.52 
+            text = "" 
+        intervals [8]:
+            xmin = 19.52 
+            xmax = 22.93 
+            text = "فيه سخونية؟ أو وجع في ضهرك من الجنب؟" 
+        intervals [9]:
+            xmin = 22.93 
+            xmax = 27.73 
+            text = "" 
+        intervals [10]:
+            xmin = 27.73 
+            xmax = 30.22 
+            text = "فيه دم في البول؟ أو إفرازات؟" 
+        intervals [11]:
+            xmin = 30.22 
+            xmax = 32.19 
+            text = "" 
+        intervals [12]:
+            xmin = 32.19 
+            xmax = 33.56 
+            text = "آخر دورة إمتى؟" 
+        intervals [13]:
+            xmin = 33.56 
+            xmax = 38.32 
+            text = "" 
+        intervals [14]:
+            xmin = 38.32 
+            xmax = 40.5 
+            text = "جالك الالتهاب ده قبل كده؟" 
+        intervals [15]:
+            xmin = 40.5 
+            xmax = 47.4 
+            text = "" 
+        intervals [16]:
+            xmin = 47.4 
+            xmax = 50.37 
+            text = "عندك حساسية من أي دوا؟ بتاخدي أدوية؟" 
+        intervals [17]:
+            xmin = 50.37 
+            xmax = 52.74 
+            text = "" 
+        intervals [18]:
+            xmin = 52.74 
+            xmax = 56.39 
+            text = "طيب، هكشف عليكي، وهنعمل تحليل بول سريع هنا." 
+        intervals [19]:
+            xmin = 56.39 
+            xmax = 76.71 
+            text = "" 
+        intervals [20]:
+            xmin = 76.71 
+            xmax = 79.96 
+            text = "الحرارة 37.1، والضغط 120 على 80، والنبض 82." 
+        intervals [21]:
+            xmin = 79.96 
+            xmax = 108.01 
+            text = "" 
+        intervals [22]:
+            xmin = 108.01 
+            xmax = 115.93 
+            text = "فيه وجع خفيف لما بدوس تحت السرة، ومفيش وجع في الجنب. وتحليل البول فيه صديد، و nitrite موجب." 
+        intervals [23]:
+            xmin = 115.93 
+            xmax = 116.81 
+            text = "" 
+        intervals [24]:
+            xmin = 116.81 
+            xmax = 119.76 
+            text = "ده التهاب مثانة بسيط، مش واصل للكلى." 
+        intervals [25]:
+            xmin = 119.76 
+            xmax = 120.46 
+            text = "" 
+        intervals [26]:
+            xmin = 120.46 
+            xmax = 123.58 
+            text = "هنعمل مزرعة بول قبل ما تبدأي المضاد الحيوي." 
+        intervals [27]:
+            xmin = 123.58 
+            xmax = 123.91 
+            text = "" 
+        intervals [28]:
+            xmin = 123.91 
+            xmax = 127.96 
+            text = "وهتاخدي Uvamin Retard 100، كبسولة مرتين في اليوم لمدة 5 أيام." 
+        intervals [29]:
+            xmin = 127.96 
+            xmax = 128.25 
+            text = "" 
+        intervals [30]:
+            xmin = 128.25 
+            xmax = 130.9 
+            text = "<UNIN/> و Panadol 500 لو فيه وجع." 
+        intervals [31]:
+            xmin = 130.9 
+            xmax = 131.68 
+            text = "" 
+        intervals [32]:
+            xmin = 131.68 
+            xmax = 135.86 
+            text = "ماشي، واشربي مية كتير، من 2 ل 3 لتر في اليوم." 
+        intervals [33]:
+            xmin = 135.86 
+            xmax = 139.62 
+            text = "" 
+        intervals [34]:
+            xmin = 139.62 
+            xmax = 145.95 
+            text = "ممكن يكون سبب. قلة المية وإنك تحبسي البول كتير بيساعدوا على الالتهاب، عشان كده المية مهمة." 
+        intervals [35]:
+            xmin = 145.95 
+            xmax = 151.13 
+            text = "" 
+        intervals [36]:
+            xmin = 151.13 
+            xmax = 155.99 
+            text = "حاولي تاخدي معاكي زجاجة مية. وتيجي لي بعد 3 أيام ومعاكي نتيجة المزرعة." 
+        intervals [37]:
+            xmin = 155.99 
+            xmax = 156.34 
+            text = "" 
+        intervals [38]:
+            xmin = 156.34 
+            xmax = 162.68 
+            text = "طيب، ولو جت لك سخونية، أو وجع في الجنب، أو ترجيع، أو دم في البول، ارجعي على طول." 
+        intervals [39]:
+            xmin = 162.68 
+            xmax = 165.54 
+            text = "" 
+        intervals [40]:
+            xmin = 165.54 
+            xmax = 166.92 
+            text = "ماشي، مع السلامة." 
+        intervals [41]:
+            xmin = 166.92 
+            xmax = 168.02 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 168.02 
+        intervals: size = 23 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 4.98 
+            text = "" 
+        intervals [2]:
+            xmin = 4.98 
+            xmax = 10.69 
+            text = "أهلا يا دكتور. عندي حرقان جامد وأنا بعمل بول، وبدخل الحمام كل شوية." 
+        intervals [3]:
+            xmin = 10.69 
+            xmax = 12.82 
+            text = "" 
+        intervals [4]:
+            xmin = 12.82 
+            xmax = 13.98 
+            text = "من يومين." 
+        intervals [5]:
+            xmin = 13.98 
+            xmax = 16.75 
+            text = "" 
+        intervals [6]:
+            xmin = 16.75 
+            xmax = 19.18 
+            text = "وجع خفيف كده تحت السرة." 
+        intervals [7]:
+            xmin = 19.18 
+            xmax = 23.6 
+            text = "" 
+        intervals [8]:
+            xmin = 23.6 
+            xmax = 27.06 
+            text = "لا، مفيش سخونية ولا وجع في الجنب." 
+        intervals [9]:
+            xmin = 27.06 
+            xmax = 30.63 
+            text = "" 
+        intervals [10]:
+            xmin = 30.63 
+            xmax = 31.33 
+            text = "لا." 
+        intervals [11]:
+            xmin = 31.33 
+            xmax = 34.15 
+            text = "" 
+        intervals [12]:
+            xmin = 34.15 
+            xmax = 38.0 
+            text = "والله من أسبوعين، وأنا مركبة لولب، ومش حامل." 
+        intervals [13]:
+            xmin = 38.0 
+            xmax = 41.38 
+            text = "" 
+        intervals [14]:
+            xmin = 41.38 
+            xmax = 46.71 
+            text = "آه، مرة السنة اللي فاتت، وأخدت مضاد حيوي مش فاكرة اسمه." 
+        intervals [15]:
+            xmin = 46.71 
+            xmax = 50.8 
+            text = "" 
+        intervals [16]:
+            xmin = 50.8 
+            xmax = 52.49 
+            text = "لا، ولا حاجة." 
+        intervals [17]:
+            xmin = 52.49 
+            xmax = 136.69 
+            text = "" 
+        intervals [18]:
+            xmin = 136.69 
+            xmax = 139.27 
+            text = "هو ده من قلة شرب المية؟" 
+        intervals [19]:
+            xmin = 139.27 
+            xmax = 146.75 
+            text = "" 
+        intervals [20]:
+            xmin = 146.75 
+            xmax = 150.85 
+            text = "آه، أنا فعلا في المدرسة مش بشرب كتير." 
+        intervals [21]:
+            xmin = 150.85 
+            xmax = 163.57 
+            text = "" 
+        intervals [22]:
+            xmin = 163.57 
+            xmax = 164.77 
+            text = "حاضر، متشكرة." 
+        intervals [23]:
+            xmin = 164.77 
+            xmax = 168.02 
+            text = "" 

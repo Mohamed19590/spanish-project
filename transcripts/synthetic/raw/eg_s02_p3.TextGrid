@@ -1,0 +1,388 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 223.54 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Doctor" 
+        xmin = 0 
+        xmax = 223.54 
+        intervals: size = 57 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 1.71 
+            text = "" 
+        intervals [2]:
+            xmin = 1.71 
+            xmax = 5.39 
+            text = "<UNIN/> تمام، اتفضلي يا حاجة. خير إن شاء الله؟" 
+        intervals [3]:
+            xmin = 5.39 
+            xmax = 10.99 
+            text = "" 
+        intervals [4]:
+            xmin = 10.99 
+            xmax = 13.7 
+            text = "تعبانة إزاي؟ إيه اللي حاسة بيه؟" 
+        intervals [5]:
+            xmin = 13.7 
+            xmax = 20.71 
+            text = "" 
+        intervals [6]:
+            xmin = 20.71 
+            xmax = 22.46 
+            text = "وبتقيسي السكر في البيت؟" 
+        intervals [7]:
+            xmin = 22.46 
+            xmax = 27.04 
+            text = "" 
+        intervals [8]:
+            xmin = 27.04 
+            xmax = 28.93 
+            text = "طيب، عملتي ال HbA1c؟" 
+        intervals [9]:
+            xmin = 28.93 
+            xmax = 33.42 
+            text = "" 
+        intervals [10]:
+            xmin = 33.42 
+            xmax = 35.94 
+            text = "ده عالي. عندك السكر من إمتى؟" 
+        intervals [11]:
+            xmin = 35.94 
+            xmax = 40.78 
+            text = "" 
+        intervals [12]:
+            xmin = 40.78 
+            xmax = 42.27 
+            text = "بتاخدي إيه بالظبط؟" 
+        intervals [13]:
+            xmin = 42.27 
+            xmax = 50.99 
+            text = "" 
+        intervals [14]:
+            xmin = 50.99 
+            xmax = 52.3 
+            text = "ماشي، منتظمة عليهم؟" 
+        intervals [15]:
+            xmin = 52.3 
+            xmax = 56.78 
+            text = "" 
+        intervals [16]:
+            xmin = 56.78 
+            xmax = 58.35 
+            text = "يعني بتاكلي إيه؟" 
+        intervals [17]:
+            xmin = 58.35 
+            xmax = 62.47 
+            text = "" 
+        intervals [18]:
+            xmin = 62.47 
+            xmax = 64.69 
+            text = "طيب. فيه تنميل في رجليكي؟" 
+        intervals [19]:
+            xmin = 64.69 
+            xmax = 68.03 
+            text = "" 
+        intervals [20]:
+            xmin = 68.03 
+            xmax = 70.67 
+            text = "فيه أي جرح في رجلك مش بيخف؟" 
+        intervals [21]:
+            xmin = 70.67 
+            xmax = 73.3 
+            text = "" 
+        intervals [22]:
+            xmin = 73.3 
+            xmax = 75.31 
+            text = "عندك حساسية من أي دوا؟" 
+        intervals [23]:
+            xmin = 75.31 
+            xmax = 80.04 
+            text = "" 
+        intervals [24]:
+            xmin = 80.04 
+            xmax = 85.14 
+            text = "تمام، هكتبها عندي. حصل لك هبوط في السكر قبل كده؟ عرق ورعشة؟" 
+        intervals [25]:
+            xmin = 85.14 
+            xmax = 87.93 
+            text = "" 
+        intervals [26]:
+            xmin = 87.93 
+            xmax = 89.41 
+            text = "طيب خليني أكشف." 
+        intervals [27]:
+            xmin = 89.41 
+            xmax = 106.87 
+            text = "" 
+        intervals [28]:
+            xmin = 106.87 
+            xmax = 111.76 
+            text = "الضغط 130 على 80، والنبض 80، والوزن 85 كيلو، والسكر العشوائي هنا 280." 
+        intervals [29]:
+            xmin = 111.76 
+            xmax = 135.88 
+            text = "" 
+        intervals [30]:
+            xmin = 135.88 
+            xmax = 140.18 
+            text = "طيب، كشف القدم: الإحساس قليل في الرجلين الاتنين، مفيش قرح، والنبض موجود." 
+        intervals [31]:
+            xmin = 140.18 
+            xmax = 140.9 
+            text = "" 
+        intervals [32]:
+            xmin = 140.9 
+            xmax = 150.05 
+            text = "يا حاجة، السكر مش منضبط، التراكمي 9.2، والمفروض يبقى تحت 7. والتنميل ده من تأثير السكر على الأعصاب، اسمه التهاب أعصاب طرفية." 
+        intervals [33]:
+            xmin = 150.05 
+            xmax = 154.34 
+            text = "" 
+        intervals [34]:
+            xmin = 154.34 
+            xmax = 158.42 
+            text = "هتكملي Glucophage 1000 مرتين في اليوم زي ما هو." 
+        intervals [35]:
+            xmin = 158.42 
+            xmax = 158.81 
+            text = "" 
+        intervals [36]:
+            xmin = 158.81 
+            xmax = 163.22 
+            text = "و Amaryl هنزوده من 2 ل 4 مللي، مرة واحدة قبل الفطار." 
+        intervals [37]:
+            xmin = 163.22 
+            xmax = 164.09 
+            text = "" 
+        intervals [38]:
+            xmin = 164.09 
+            xmax = 167.32 
+            text = "وهنضيف Januvia 100 مللي، حباية مرة في اليوم." 
+        intervals [39]:
+            xmin = 167.32 
+            xmax = 167.66 
+            text = "" 
+        intervals [40]:
+            xmin = 167.66 
+            xmax = 170.89 
+            text = "طيب، و Tritace 5 مللي كملي عليه للضغط." 
+        intervals [41]:
+            xmin = 170.89 
+            xmax = 171.47 
+            text = "" 
+        intervals [42]:
+            xmin = 171.47 
+            xmax = 174.26 
+            text = "وللتنميل هتاخدي Milga، حباية مرتين في اليوم." 
+        intervals [43]:
+            xmin = 174.26 
+            xmax = 178.08 
+            text = "" 
+        intervals [44]:
+            xmin = 178.08 
+            xmax = 182.88 
+            text = "معلش، كلهم مهمين. والأهم الأكل: قللي الرز والعيش والحلويات، وهحولك لأخصائية تغذية." 
+        intervals [45]:
+            xmin = 182.88 
+            xmax = 183.29 
+            text = "" 
+        intervals [46]:
+            xmin = 183.29 
+            xmax = 189.52 
+            text = "وهنعمل تحاليل: وظايف كلى، والزلال في البول، والدهون، وكمان تكشفي على قاع العين عند دكتور العيون." 
+        intervals [47]:
+            xmin = 189.52 
+            xmax = 192.57 
+            text = "" 
+        intervals [48]:
+            xmin = 192.57 
+            xmax = 199.0 
+            text = "لا، مش دلوقتي. هنجرب الأدوية دي شهر، ولو السكر ما نزلش ساعتها نتكلم في الإنسولين." 
+        intervals [49]:
+            xmin = 199.0 
+            xmax = 199.52 
+            text = "" 
+        intervals [50]:
+            xmin = 199.52 
+            xmax = 203.97 
+            text = "وخلي بالك من رجليكي، اغسليهم وبصي عليهم كل يوم، ومتمشيش حافية." 
+        intervals [51]:
+            xmin = 203.97 
+            xmax = 204.31 
+            text = "" 
+        intervals [52]:
+            xmin = 204.31 
+            xmax = 210.72 
+            text = "ولو حسيتي بعرق ورعشة أو دوخة، ده ممكن يكون هبوط سكر، كلي حاجة مسكرة على طول وكلميني." 
+        intervals [53]:
+            xmin = 210.72 
+            xmax = 212.65 
+            text = "" 
+        intervals [54]:
+            xmin = 212.65 
+            xmax = 216.44 
+            text = "وتيجي لي follow-up بعد شهر ومعاكي ورقة السكر بتاعة البيت." 
+        intervals [55]:
+            xmin = 216.44 
+            xmax = 220.44 
+            text = "" 
+        intervals [56]:
+            xmin = 220.44 
+            xmax = 222.13 
+            text = "مع السلامة يا حاجة." 
+        intervals [57]:
+            xmin = 222.13 
+            xmax = 223.54 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 223.54 
+        intervals: size = 35 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 6.2 
+            text = "" 
+        intervals [2]:
+            xmin = 6.2 
+            xmax = 10.31 
+            text = "أهلا يا دكتور. والله السكر عالي معايا الشهر ده، وتعبانة." 
+        intervals [3]:
+            xmin = 10.31 
+            xmax = 14.25 
+            text = "" 
+        intervals [4]:
+            xmin = 14.25 
+            xmax = 19.93 
+            text = "يعني بشرب مية كتير جدا، وبقوم بالليل أدخل الحمام 3 أو 4 مرات." 
+        intervals [5]:
+            xmin = 19.93 
+            xmax = 23.33 
+            text = "" 
+        intervals [6]:
+            xmin = 23.33 
+            xmax = 26.46 
+            text = "آه، بيبقى من 250 ل 300." 
+        intervals [7]:
+            xmin = 26.46 
+            xmax = 29.61 
+            text = "" 
+        intervals [8]:
+            xmin = 29.61 
+            xmax = 32.71 
+            text = "آه عملته الأسبوع اللي فات، طلع 9.2." 
+        intervals [9]:
+            xmin = 32.71 
+            xmax = 36.83 
+            text = "" 
+        intervals [10]:
+            xmin = 36.83 
+            xmax = 40.1 
+            text = "والله من 8 سنين، وعندي ضغط كمان." 
+        intervals [11]:
+            xmin = 40.1 
+            xmax = 42.63 
+            text = "" 
+        intervals [12]:
+            xmin = 42.63 
+            xmax = 50.11 
+            text = "باخد Glucophage 1000 مرتين في اليوم، و Amaryl 2 مللي الصبح، و Tritace 5 مللي للضغط." 
+        intervals [13]:
+            xmin = 50.11 
+            xmax = 53.01 
+            text = "" 
+        intervals [14]:
+            xmin = 53.01 
+            xmax = 56.53 
+            text = "آه منتظمة، بس الأكل هو اللي مش مظبوط." 
+        intervals [15]:
+            xmin = 56.53 
+            xmax = 58.99 
+            text = "" 
+        intervals [16]:
+            xmin = 58.99 
+            xmax = 61.69 
+            text = "والله بحب الرز والعيش، والحلويات بصراحة." 
+        intervals [17]:
+            xmin = 61.69 
+            xmax = 65.41 
+            text = "" 
+        intervals [18]:
+            xmin = 65.41 
+            xmax = 67.63 
+            text = "آه ساعات بتنمل، خصوصا بالليل." 
+        intervals [19]:
+            xmin = 67.63 
+            xmax = 71.13 
+            text = "" 
+        intervals [20]:
+            xmin = 71.13 
+            xmax = 72.81 
+            text = "لا الحمد لله." 
+        intervals [21]:
+            xmin = 72.81 
+            xmax = 75.84 
+            text = "" 
+        intervals [22]:
+            xmin = 75.84 
+            xmax = 79.17 
+            text = "آه، Septrin، طلع لي طفح في جلدي." 
+        intervals [23]:
+            xmin = 79.17 
+            xmax = 85.97 
+            text = "" 
+        intervals [24]:
+            xmin = 85.97 
+            xmax = 87.48 
+            text = "لا، ما حصلش." 
+        intervals [25]:
+            xmin = 87.48 
+            xmax = 150.48 
+            text = "" 
+        intervals [26]:
+            xmin = 150.48 
+            xmax = 153.46 
+            text = "يعني يا خبر. طب هعمل إيه؟" 
+        intervals [27]:
+            xmin = 153.46 
+            xmax = 174.78 
+            text = "" 
+        intervals [28]:
+            xmin = 174.78 
+            xmax = 177.31 
+            text = "دول أدوية كتير يا دكتور." 
+        intervals [29]:
+            xmin = 177.31 
+            xmax = 189.94 
+            text = "" 
+        intervals [30]:
+            xmin = 189.94 
+            xmax = 192.18 
+            text = "هو أنا هحتاج آخد إنسولين؟" 
+        intervals [31]:
+            xmin = 192.18 
+            xmax = 211.24 
+            text = "" 
+        intervals [32]:
+            xmin = 211.24 
+            xmax = 211.98 
+            text = "حاضر." 
+        intervals [33]:
+            xmin = 211.98 
+            xmax = 216.78 
+            text = "" 
+        intervals [34]:
+            xmin = 216.78 
+            xmax = 219.85 
+            text = "إن شاء الله، متشكرة يا دكتور." 
+        intervals [35]:
+            xmin = 219.85 
+            xmax = 223.54 
+            text = "" 

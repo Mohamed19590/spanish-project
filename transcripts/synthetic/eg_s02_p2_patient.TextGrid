@@ -1,0 +1,154 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 231.41 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 231.41 
+        intervals: size = 35 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 7.05 
+            text = "" 
+        intervals [2]:
+            xmin = 7.05 
+            xmax = 11.85 
+            text = "أهلا يا دكتور. والله السكر عالي معايا الشهر <UNSURE>ده، وتعبانة.</UNSURE>" 
+        intervals [3]:
+            xmin = 11.85 
+            xmax = 15.45 
+            text = "" 
+        intervals [4]:
+            xmin = 15.45 
+            xmax = 20.65 
+            text = "يعني بشرب مية كتير جدا، وبقوم بالليل أدخل الحمام 3 أو 4 مرات." 
+        intervals [5]:
+            xmin = 20.65 
+            xmax = 23.69 
+            text = "" 
+        intervals [6]:
+            xmin = 23.69 
+            xmax = 26.81 
+            text = "آه، بيبقى من 250 ل 300." 
+        intervals [7]:
+            xmin = 26.81 
+            xmax = 30.24 
+            text = "" 
+        intervals [8]:
+            xmin = 30.24 
+            xmax = 33.53 
+            text = "آه عملته الأسبوع اللي فات، طلع 9.2." 
+        intervals [9]:
+            xmin = 33.53 
+            xmax = 37.44 
+            text = "" 
+        intervals [10]:
+            xmin = 37.44 
+            xmax = 40.15 
+            text = "من 8 سنين، وعندي ضغط كمان." 
+        intervals [11]:
+            xmin = 40.15 
+            xmax = 42.69 
+            text = "" 
+        intervals [12]:
+            xmin = 42.69 
+            xmax = 49.04 
+            text = "باخد Glucophage 1000 مرتين في اليوم، و Amaryl 2 مللي الصبح، و Tritace 5 <UNSURE>مللي للضغط.</UNSURE>" 
+        intervals [13]:
+            xmin = 49.04 
+            xmax = 51.5 
+            text = "" 
+        intervals [14]:
+            xmin = 51.5 
+            xmax = 54.89 
+            text = "آه منتظمة، بس الأكل هو اللي مش مظبوط." 
+        intervals [15]:
+            xmin = 54.89 
+            xmax = 57.33 
+            text = "" 
+        intervals [16]:
+            xmin = 57.33 
+            xmax = 59.82 
+            text = "بحب الرز والعيش، والحلويات بصراحة." 
+        intervals [17]:
+            xmin = 59.82 
+            xmax = 63.01 
+            text = "" 
+        intervals [18]:
+            xmin = 63.01 
+            xmax = 65.24 
+            text = "آه ساعات بتنمل، خصوصا بالليل." 
+        intervals [19]:
+            xmin = 65.24 
+            xmax = 68.7 
+            text = "" 
+        intervals [20]:
+            xmin = 68.7 
+            xmax = 70.18 
+            text = "لا الحمد لله." 
+        intervals [21]:
+            xmin = 70.18 
+            xmax = 73.3 
+            text = "" 
+        intervals [22]:
+            xmin = 73.3 
+            xmax = 76.31 
+            text = "آه، Septrin، طلع لي طفح في جلدي." 
+        intervals [23]:
+            xmin = 76.31 
+            xmax = 81.27 
+            text = "" 
+        intervals [24]:
+            xmin = 81.27 
+            xmax = 82.74 
+            text = "لا، ما حصلش." 
+        intervals [25]:
+            xmin = 82.74 
+            xmax = 154.04 
+            text = "" 
+        intervals [26]:
+            xmin = 154.04 
+            xmax = 157.39 
+            text = "بص يا دكتور، يا خبر. طب هعمل إيه؟" 
+        intervals [27]:
+            xmin = 157.39 
+            xmax = 179.15 
+            text = "" 
+        intervals [28]:
+            xmin = 179.15 
+            xmax = 182.17 
+            text = "يعني دول أدوية كتير يا دكتور." 
+        intervals [29]:
+            xmin = 182.17 
+            xmax = 195.6 
+            text = "" 
+        intervals [30]:
+            xmin = 195.6 
+            xmax = 198.02 
+            text = "هو أنا هحتاج آخد إنسولين؟" 
+        intervals [31]:
+            xmin = 198.02 
+            xmax = 217.89 
+            text = "" 
+        intervals [32]:
+            xmin = 217.89 
+            xmax = 218.59 
+            text = "حاضر." 
+        intervals [33]:
+            xmin = 218.59 
+            xmax = 223.76 
+            text = "" 
+        intervals [34]:
+            xmin = 223.76 
+            xmax = 226.93 
+            text = "هو إن شاء الله، متشكرة يا دكتور." 
+        intervals [35]:
+            xmin = 226.93 
+            xmax = 231.41 
+            text = "" 

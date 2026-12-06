@@ -1,0 +1,266 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 257.68 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Doctor" 
+        xmin = 0 
+        xmax = 257.68 
+        intervals: size = 63 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 1.91 
+            text = "" 
+        intervals [2]:
+            xmin = 1.91 
+            xmax = 4.59 
+            text = "أهلا يا أستاذ، اتفضل. إيه أخبارك؟ خير؟" 
+        intervals [3]:
+            xmin = 4.59 
+            xmax = 14.46 
+            text = "" 
+        intervals [4]:
+            xmin = 14.46 
+            xmax = 16.59 
+            text = "من إمتى الصداع ده بدأ؟" 
+        intervals [5]:
+            xmin = 16.59 
+            xmax = 22.29 
+            text = "" 
+        intervals [6]:
+            xmin = 22.29 
+            xmax = 25.04 
+            text = "طيب وقست ال BP في البيت؟" 
+        intervals [7]:
+            xmin = 25.04 
+            xmax = 29.84 
+            text = "" 
+        intervals [8]:
+            xmin = 29.84 
+            xmax = 31.82 
+            text = "إنت عندك الضغط من إمتى؟" 
+        intervals [9]:
+            xmin = 31.82 
+            xmax = 35.26 
+            text = "" 
+        intervals [10]:
+            xmin = 35.26 
+            xmax = 37.15 
+            text = "وبتاخد إيه حاليا للضغط؟" 
+        intervals [11]:
+            xmin = 37.15 
+            xmax = 43.11 
+            text = "" 
+        intervals [12]:
+            xmin = 43.11 
+            xmax = 44.19 
+            text = "وقفته ليه؟" 
+        intervals [13]:
+            xmin = 44.19 
+            xmax = 48.32 
+            text = "" 
+        intervals [14]:
+            xmin = 48.32 
+            xmax = 51.84 
+            text = "ده سبب مهم. كنت منتظم عليه قبل كده؟" 
+        intervals [15]:
+            xmin = 51.84 
+            xmax = 56.33 
+            text = "" 
+        intervals [16]:
+            xmin = 56.33 
+            xmax = 57.74 
+            text = "فاكر الجرعة كام؟" 
+        intervals [17]:
+            xmin = 57.74 
+            xmax = 61.66 
+            text = "" 
+        intervals [18]:
+            xmin = 61.66 
+            xmax = 65.13 
+            text = "طيب. عندك أي وجع في صدرك، أو نهجان؟" 
+        intervals [19]:
+            xmin = 65.13 
+            xmax = 69.24 
+            text = "" 
+        intervals [20]:
+            xmin = 69.24 
+            xmax = 73.9 
+            text = "زغللة في عينك؟ أو ضعف أو تنميل في إيدك أو رجلك؟" 
+        intervals [21]:
+            xmin = 73.9 
+            xmax = 77.56 
+            text = "" 
+        intervals [22]:
+            xmin = 77.56 
+            xmax = 80.39 
+            text = "عندك أي أمراض تانية؟ سكر، قلب؟" 
+        intervals [23]:
+            xmin = 80.39 
+            xmax = 83.13 
+            text = "" 
+        intervals [24]:
+            xmin = 83.13 
+            xmax = 85.39 
+            text = "عندك حساسية من أي دوا؟" 
+        intervals [25]:
+            xmin = 85.39 
+            xmax = 88.14 
+            text = "" 
+        intervals [26]:
+            xmin = 88.14 
+            xmax = 88.86 
+            text = "بتدخن؟" 
+        intervals [27]:
+            xmin = 88.86 
+            xmax = 91.41 
+            text = "" 
+        intervals [28]:
+            xmin = 91.41 
+            xmax = 93.83 
+            text = "تمام، وأكلك عامل إزاي؟ بتحب الملح؟" 
+        intervals [29]:
+            xmin = 93.83 
+            xmax = 97.91 
+            text = "" 
+        intervals [30]:
+            xmin = 97.91 
+            xmax = 98.95 
+            text = "وبتتحرك؟ بتتمشى؟" 
+        intervals [31]:
+            xmin = 98.95 
+            xmax = 103.42 
+            text = "" 
+        intervals [32]:
+            xmin = 103.42 
+            xmax = 106.47 
+            text = "حد في العيلة عنده ضغط أو قلب؟" 
+        intervals [33]:
+            xmin = 106.47 
+            xmax = 112.32 
+            text = "" 
+        intervals [34]:
+            xmin = 112.32 
+            xmax = 115.05 
+            text = "Okay، الله يرحمه. طيب خليني أكشف عليك." 
+        intervals [35]:
+            xmin = 115.05 
+            xmax = 141.68 
+            text = "" 
+        intervals [36]:
+            xmin = 141.68 
+            xmax = 146.12 
+            text = "ال BP 165 على 100، والنبض 88، والوزن 92 كيلو." 
+        intervals [37]:
+            xmin = 146.12 
+            xmax = 164.34 
+            text = "" 
+        intervals [38]:
+            xmin = 164.34 
+            xmax = 167.7 
+            text = "القلب سليم، وال chest clear، ومفيش oedema في الرجلين." 
+        intervals [39]:
+            xmin = 167.7 
+            xmax = 168.12 
+            text = "" 
+        intervals [40]:
+            xmin = 168.12 
+            xmax = 175.61 
+            text = "طيب يا أستاذ، الصداع ده من الضغط العالي، والضغط عالي عشان وقفت العلاج. ده اسمه ضغط مش منضبط." 
+        intervals [41]:
+            xmin = 175.61 
+            xmax = 177.77 
+            text = "" 
+        intervals [42]:
+            xmin = 177.77 
+            xmax = 183.11 
+            text = "لو ما اتظبطش ممكن يأثر على القلب والكلى والمخ، بس إن شاء الله هنظبطه." 
+        intervals [43]:
+            xmin = 183.11 
+            xmax = 183.84 
+            text = "" 
+        intervals [44]:
+            xmin = 183.84 
+            xmax = 188.26 
+            text = "أولا هترجع Concor 5 مللي، حباية واحدة الصبح كل يوم." 
+        intervals [45]:
+            xmin = 188.26 
+            xmax = 189.1 
+            text = "" 
+        intervals [46]:
+            xmin = 189.1 
+            xmax = 193.95 
+            text = "Okay، وهنضيف معاه Norvasc 5 مللي، حباية مرة واحدة في اليوم." 
+        intervals [47]:
+            xmin = 193.95 
+            xmax = 196.43 
+            text = "" 
+        intervals [48]:
+            xmin = 196.43 
+            xmax = 200.07 
+            text = "آه الاتنين مع بعض، عشان الضغط عالي شوية." 
+        intervals [49]:
+            xmin = 200.07 
+            xmax = 200.44 
+            text = "" 
+        intervals [50]:
+            xmin = 200.44 
+            xmax = 204.56 
+            text = "ولازم تقلل الملح، وتبطل السجاير، وتتمشى نص ساعة كل يوم." 
+        intervals [51]:
+            xmin = 204.56 
+            xmax = 207.66 
+            text = "" 
+        intervals [52]:
+            xmin = 207.66 
+            xmax = 214.61 
+            text = "حاول، دي أهم حاجة لقلبك. وعايزك تقيس الضغط في البيت مرتين في اليوم وتكتبه في ورقة." 
+        intervals [53]:
+            xmin = 214.61 
+            xmax = 215.25 
+            text = "" 
+        intervals [54]:
+            xmin = 215.25 
+            xmax = 222.15 
+            text = "تمام، وهنعمل تحاليل: وظايف كلى creatinine و potassium، و lipid profile، وسكر صايم، ورسم قلب ECG." 
+        intervals [55]:
+            xmin = 222.15 
+            xmax = 222.63 
+            text = "" 
+        intervals [56]:
+            xmin = 222.63 
+            xmax = 225.87 
+            text = "وتيجي لي متابعة بعد أسبوعين، ومعاك الورقة والتحاليل." 
+        intervals [57]:
+            xmin = 225.87 
+            xmax = 231.09 
+            text = "" 
+        intervals [58]:
+            xmin = 231.09 
+            xmax = 238.01 
+            text = "غالبا آه، الضغط مرض مزمن والدوا بيحميك. لو ظبطت الأكل والوزن ممكن نقلل الجرعة بعدين، بس متوقفوش لوحدك تاني." 
+        intervals [59]:
+            xmin = 238.01 
+            xmax = 240.79 
+            text = "" 
+        intervals [60]:
+            xmin = 240.79 
+            xmax = 249.67 
+            text = "طيب، ولو حسيت بوجع في صدرك، أو صداع جامد جدا، أو ضعف في إيدك أو رجلك، أو زغللة، تيجي الطوارئ على طول." 
+        intervals [61]:
+            xmin = 249.67 
+            xmax = 254.01 
+            text = "" 
+        intervals [62]:
+            xmin = 254.01 
+            xmax = 256.01 
+            text = "ألف سلامة، مع السلامة." 
+        intervals [63]:
+            xmin = 256.01 
+            xmax = 257.68 
+            text = "" 

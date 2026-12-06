@@ -10,6 +10,7 @@ Python 3.9+, standard library only (`rapidfuzz` is optional and only speeds up C
 | `evaluate_wer.py` | WER, CER, English-token error rate and term error rate, for one recording or a whole folder |
 | `evaluate_fields.py` | Precision/recall for diagnoses, medications (plus dose/frequency), allergies and vitals |
 | `validate_dataset.py` | Checks naming, completeness and TextGrid validity; prints progress out of 24 |
+| `make_synthetic_transcripts.py` | Writes SYNTHETIC PriMock57-style transcripts for all 24 consultations into `transcripts/synthetic/` (testing and training only) |
 | `utils.py` | Shared TextGrid reading/writing and tag handling |
 
 Try them on the synthetic demo:

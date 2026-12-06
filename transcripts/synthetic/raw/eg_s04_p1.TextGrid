@@ -1,0 +1,260 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 139.67 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Doctor" 
+        xmin = 0 
+        xmax = 139.67 
+        intervals: size = 39 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 2.13 
+            text = "" 
+        intervals [2]:
+            xmin = 2.13 
+            xmax = 3.92 
+            text = "صباح الخير، اتفضلي. خير؟" 
+        intervals [3]:
+            xmin = 3.92 
+            xmax = 9.62 
+            text = "" 
+        intervals [4]:
+            xmin = 9.62 
+            xmax = 10.76 
+            text = "من إمتى؟" 
+        intervals [5]:
+            xmin = 10.76 
+            xmax = 12.88 
+            text = "" 
+        intervals [6]:
+            xmin = 12.88 
+            xmax = 14.02 
+            text = "فيه سخونية؟" 
+        intervals [7]:
+            xmin = 14.02 
+            xmax = 18.12 
+            text = "" 
+        intervals [8]:
+            xmin = 18.12 
+            xmax = 20.19 
+            text = "طيب، فيه كحة أو رشح؟" 
+        intervals [9]:
+            xmin = 20.19 
+            xmax = 23.99 
+            text = "" 
+        intervals [10]:
+            xmin = 23.99 
+            xmax = 26.21 
+            text = "جالك الالتهاب ده قبل كده؟" 
+        intervals [11]:
+            xmin = 26.21 
+            xmax = 29.74 
+            text = "" 
+        intervals [12]:
+            xmin = 29.74 
+            xmax = 31.6 
+            text = "Okay، أخدتي ساعتها إيه؟" 
+        intervals [13]:
+            xmin = 31.6 
+            xmax = 40.5 
+            text = "" 
+        intervals [14]:
+            xmin = 40.5 
+            xmax = 45.39 
+            text = "كويس جدا إنك قلتي، ده مهم. بتاخدي أي أدوية تانية؟ عندك أمراض مزمنة؟" 
+        intervals [15]:
+            xmin = 45.39 
+            xmax = 47.88 
+            text = "" 
+        intervals [16]:
+            xmin = 47.88 
+            xmax = 49.87 
+            text = "طيب افتحي بقك، وقولي آه." 
+        intervals [17]:
+            xmin = 49.87 
+            xmax = 67.55 
+            text = "" 
+        intervals [18]:
+            xmin = 67.55 
+            xmax = 72.58 
+            text = "Okay، Temperature 38.6، heart rate 104، ال BP 110 على 70، وال SpO2 98." 
+        intervals [19]:
+            xmin = 72.58 
+            xmax = 73.41 
+            text = "" 
+        intervals [20]:
+            xmin = 73.41 
+            xmax = 80.86 
+            text = "ال tonsils enlarged و red، وعليها white exudate، وفيه tender anterior cervical lymph nodes، و no cough." 
+        intervals [21]:
+            xmin = 80.86 
+            xmax = 81.51 
+            text = "" 
+        intervals [22]:
+            xmin = 81.51 
+            xmax = 83.27 
+            text = "ده tonsillitis، وغالبا bacterial." 
+        intervals [23]:
+            xmin = 83.27 
+            xmax = 84.07 
+            text = "" 
+        intervals [24]:
+            xmin = 84.07 
+            xmax = 90.99 
+            text = "عشان الحساسية من ال penicillin، مش هديكي Augmentin. هديكي Zithromax 500، حباية مرة في اليوم لمدة 3 أيام بس." 
+        intervals [25]:
+            xmin = 90.99 
+            xmax = 93.68 
+            text = "" 
+        intervals [26]:
+            xmin = 93.68 
+            xmax = 97.52 
+            text = "آه، Zithromax بيفضل شغال في الجسم، 3 أيام كفاية." 
+        intervals [27]:
+            xmin = 97.52 
+            xmax = 97.78 
+            text = "" 
+        intervals [28]:
+            xmin = 97.78 
+            xmax = 103.59 
+            text = "و Brufen 400، 3 مرات في اليوم بعد الأكل، لمدة 5 أيام، للوجع والسخونية." 
+        intervals [29]:
+            xmin = 103.59 
+            xmax = 104.38 
+            text = "" 
+        intervals [30]:
+            xmin = 104.38 
+            xmax = 108.49 
+            text = "واعملي غرغرة بمية دافية وملح، واشربي سوايل كتير، وارتاحي." 
+        intervals [31]:
+            xmin = 108.49 
+            xmax = 113.89 
+            text = "" 
+        intervals [32]:
+            xmin = 113.89 
+            xmax = 120.34 
+            text = "إن شاء الله آه، بعد يومين تلاتة من العلاج هتبقي أحسن بكتير. ارتاحي النهارده وبكرة." 
+        intervals [33]:
+            xmin = 120.34 
+            xmax = 120.63 
+            text = "" 
+        intervals [34]:
+            xmin = 120.63 
+            xmax = 124.67 
+            text = "لو ما اتحسنتيش بعد 3 أيام، ارجعي لي follow-up." 
+        intervals [35]:
+            xmin = 124.67 
+            xmax = 125.51 
+            text = "" 
+        intervals [36]:
+            xmin = 125.51 
+            xmax = 133.18 
+            text = "ولو مش قادرة تبلعي ريقك، أو ريالتك بتنزل، أو مش قادرة تفتحي بقك، أو نفسك بقى صعب، تروحي الطوارئ فورا." 
+        intervals [37]:
+            xmin = 133.18 
+            xmax = 135.67 
+            text = "" 
+        intervals [38]:
+            xmin = 135.67 
+            xmax = 138.59 
+            text = "العفو، ألف سلامة، وربنا يوفقك في الامتحانات." 
+        intervals [39]:
+            xmin = 138.59 
+            xmax = 139.67 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 139.67 
+        intervals: size = 21 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 4.51 
+            text = "" 
+        intervals [2]:
+            xmin = 4.51 
+            xmax = 8.79 
+            text = "يعني أهلا يا دكتور. زوري واجعني جدا ومش قادرة أبلع." 
+        intervals [3]:
+            xmin = 8.79 
+            xmax = 11.1 
+            text = "" 
+        intervals [4]:
+            xmin = 11.1 
+            xmax = 12.32 
+            text = "من يومين." 
+        intervals [5]:
+            xmin = 12.32 
+            xmax = 14.89 
+            text = "" 
+        intervals [6]:
+            xmin = 14.89 
+            xmax = 17.54 
+            text = "آه، قستها في البيت كانت 38.8." 
+        intervals [7]:
+            xmin = 17.54 
+            xmax = 20.95 
+            text = "" 
+        intervals [8]:
+            xmin = 20.95 
+            xmax = 23.26 
+            text = "لا، مفيش كحة ولا رشح." 
+        intervals [9]:
+            xmin = 23.26 
+            xmax = 26.94 
+            text = "" 
+        intervals [10]:
+            xmin = 26.94 
+            xmax = 29.19 
+            text = "آه، مرتين السنة اللي فاتت." 
+        intervals [11]:
+            xmin = 29.19 
+            xmax = 32.24 
+            text = "" 
+        intervals [12]:
+            xmin = 32.24 
+            xmax = 40.2 
+            text = "أخدت Augmentin مرة، بس شفايفي ورمت وطلع لي هرش في جسمي كله. فأنا عندي حساسية من ال penicillin." 
+        intervals [13]:
+            xmin = 40.2 
+            xmax = 46.15 
+            text = "" 
+        intervals [14]:
+            xmin = 46.15 
+            xmax = 47.25 
+            text = "لا خالص." 
+        intervals [15]:
+            xmin = 47.25 
+            xmax = 91.29 
+            text = "" 
+        intervals [16]:
+            xmin = 91.29 
+            xmax = 93.36 
+            text = "3 أيام بس تكفي؟" 
+        intervals [17]:
+            xmin = 93.36 
+            xmax = 109.39 
+            text = "" 
+        intervals [18]:
+            xmin = 109.39 
+            xmax = 113.3 
+            text = "عندي امتحانات الأسبوع الجاي. هقدر أذاكر وأنزل الامتحان؟" 
+        intervals [19]:
+            xmin = 113.3 
+            xmax = 133.5 
+            text = "" 
+        intervals [20]:
+            xmin = 133.5 
+            xmax = 135.31 
+            text = "حاضر، شكرا يا دكتور." 
+        intervals [21]:
+            xmin = 135.31 
+            xmax = 139.67 
+            text = "" 

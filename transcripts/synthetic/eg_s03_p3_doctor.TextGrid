@@ -1,0 +1,202 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 172.81 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Doctor" 
+        xmin = 0 
+        xmax = 172.81 
+        intervals: size = 47 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 1.68 
+            text = "" 
+        intervals [2]:
+            xmin = 1.68 
+            xmax = 4.44 
+            text = "تمام، اتفضل. خير، إيه اللي تاعبك؟" 
+        intervals [3]:
+            xmin = 4.44 
+            xmax = 9.95 
+            text = "" 
+        intervals [4]:
+            xmin = 9.95 
+            xmax = 11.85 
+            text = "الإسهال ده كام مرة؟" 
+        intervals [5]:
+            xmin = 11.85 
+            xmax = 15.76 
+            text = "" 
+        intervals [6]:
+            xmin = 15.76 
+            xmax = 17.4 
+            text = "فيه دم في البراز؟" 
+        intervals [7]:
+            xmin = 17.4 
+            xmax = 19.89 
+            text = "" 
+        intervals [8]:
+            xmin = 19.89 
+            xmax = 20.59 
+            text = "رجعت؟" 
+        intervals [9]:
+            xmin = 20.59 
+            xmax = 25.34 
+            text = "" 
+        intervals [10]:
+            xmin = 25.34 
+            xmax = 27.12 
+            text = "أكلت حاجة من بره؟" 
+        intervals [11]:
+            xmin = 27.12 
+            xmax = 33.49 
+            text = "" 
+        intervals [12]:
+            xmin = 33.49 
+            xmax = 35.24 
+            text = "طيب. بتعرف تشرب مية؟" 
+        intervals [13]:
+            xmin = 35.24 
+            xmax = 40.62 
+            text = "" 
+        intervals [14]:
+            xmin = 40.62 
+            xmax = 42.02 
+            text = "المغص فين بالظبط؟" 
+        intervals [15]:
+            xmin = 42.02 
+            xmax = 46.0 
+            text = "" 
+        intervals [16]:
+            xmin = 46.0 
+            xmax = 48.76 
+            text = "ماشي، عندك أمراض مزمنة؟ بتاخد أدوية؟" 
+        intervals [17]:
+            xmin = 48.76 
+            xmax = 51.4 
+            text = "" 
+        intervals [18]:
+            xmin = 51.4 
+            xmax = 53.43 
+            text = "تمام، حساسية من أي دوا؟" 
+        intervals [19]:
+            xmin = 53.43 
+            xmax = 56.83 
+            text = "" 
+        intervals [20]:
+            xmin = 56.83 
+            xmax = 59.52 
+            text = "كويس إنك قلت. خليني أكشف عليك." 
+        intervals [21]:
+            xmin = 59.52 
+            xmax = 73.23 
+            text = "" 
+        intervals [22]:
+            xmin = 73.23 
+            xmax = 76.87 
+            text = "ماشي، الحرارة 37.9، الضغط 115 على 75، والنبض 98." 
+        intervals [23]:
+            xmin = 76.87 
+            xmax = 102.56 
+            text = "" 
+        intervals [24]:
+            xmin = 102.56 
+            xmax = 108.21 
+            text = "بقك ناشف شوية، يعني عندك جفاف بسيط. البطن طرية، فيه ألم خفيف لما بدوس، والمصارين شغالة." 
+        intervals [25]:
+            xmin = 108.21 
+            xmax = 108.54 
+            text = "" 
+        intervals [26]:
+            xmin = 108.54 
+            xmax = 112.62 
+            text = "ده نزلة معوية، غالبا من الأكل، ومعاها جفاف بسيط." 
+        intervals [27]:
+            xmin = 112.62 
+            xmax = 115.4 
+            text = "" 
+        intervals [28]:
+            xmin = 115.4 
+            xmax = 121.21 
+            text = "أهم حاجة السوايل. هتاخد Rehydran، كيس في كوباية مية بعد كل مرة إسهال." 
+        intervals [29]:
+            xmin = 121.21 
+            xmax = 122.0 
+            text = "" 
+        intervals [30]:
+            xmin = 122.0 
+            xmax = 126.25 
+            text = "و Antinal 200، كبسولة كل 6 ساعات لمدة 5 أيام." 
+        intervals [31]:
+            xmin = 126.25 
+            xmax = 127.02 
+            text = "" 
+        intervals [32]:
+            xmin = 127.02 
+            xmax = 132.98 
+            text = "<UNIN/> و Motilium 10 مللي، 3 مرات في اليوم قبل الأكل، لمدة 3 أيام، عشان الترجيع." 
+        intervals [33]:
+            xmin = 132.98 
+            xmax = 133.42 
+            text = "" 
+        intervals [34]:
+            xmin = 133.42 
+            xmax = 136.74 
+            text = "ولو سخنت، Panadol 500 كل 6 ل 8 ساعات." 
+        intervals [35]:
+            xmin = 136.74 
+            xmax = 140.22 
+            text = "" 
+        intervals [36]:
+            xmin = 140.22 
+            xmax = 143.45 
+            text = "لا طبعا، عشان الحساسية. ومش محتاجينه أصلا." 
+        intervals [37]:
+            xmin = 143.45 
+            xmax = 144.23 
+            text = "" 
+        intervals [38]:
+            xmin = 144.23 
+            xmax = 146.77 
+            text = "كل أكل خفيف، واشرب سوايل كتير." 
+        intervals [39]:
+            xmin = 146.77 
+            xmax = 150.91 
+            text = "" 
+        intervals [40]:
+            xmin = 150.91 
+            xmax = 152.89 
+            text = "آه، هكتب لك إجازة يومين." 
+        intervals [41]:
+            xmin = 152.89 
+            xmax = 153.33 
+            text = "" 
+        intervals [42]:
+            xmin = 153.33 
+            xmax = 156.99 
+            text = "لو ما اتحسنتش بعد 3 أيام، هنعمل تحليل براز." 
+        intervals [43]:
+            xmin = 156.99 
+            xmax = 157.65 
+            text = "" 
+        intervals [44]:
+            xmin = 157.65 
+            xmax = 167.14 
+            text = "ولو لقيت دم في البراز، أو بترجع أي حاجة بتشربها، أو البول وقف 8 ساعات، أو الحرارة عليت جامد، تيجي الطوارئ على طول." 
+        intervals [45]:
+            xmin = 167.14 
+            xmax = 170.06 
+            text = "" 
+        intervals [46]:
+            xmin = 170.06 
+            xmax = 171.1 
+            text = "مع السلامة." 
+        intervals [47]:
+            xmin = 171.1 
+            xmax = 172.81 
+            text = "" 

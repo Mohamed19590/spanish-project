@@ -1,0 +1,340 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 190.79 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Doctor" 
+        xmin = 0 
+        xmax = 190.79 
+        intervals: size = 55 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 1.74 
+            text = "" 
+        intervals [2]:
+            xmin = 1.74 
+            xmax = 4.47 
+            text = "صباح الخير يا أستاذ، اتفضل. خير؟" 
+        intervals [3]:
+            xmin = 4.47 
+            xmax = 10.73 
+            text = "" 
+        intervals [4]:
+            xmin = 10.73 
+            xmax = 12.16 
+            text = "الوجع بيزيد إمتى؟" 
+        intervals [5]:
+            xmin = 12.16 
+            xmax = 18.05 
+            text = "" 
+        intervals [6]:
+            xmin = 18.05 
+            xmax = 20.03 
+            text = "طيب، بتاخد أي أدوية؟" 
+        intervals [7]:
+            xmin = 20.03 
+            xmax = 27.44 
+            text = "" 
+        intervals [8]:
+            xmin = 27.44 
+            xmax = 28.49 
+            text = "وحاجة للمعدة؟" 
+        intervals [9]:
+            xmin = 28.49 
+            xmax = 31.57 
+            text = "" 
+        intervals [10]:
+            xmin = 31.57 
+            xmax = 33.02 
+            text = "عملت أي تحاليل؟" 
+        intervals [11]:
+            xmin = 33.02 
+            xmax = 38.91 
+            text = "" 
+        intervals [12]:
+            xmin = 38.91 
+            xmax = 42.12 
+            text = "تمام، ال H. pylori stool antigen positive." 
+        intervals [13]:
+            xmin = 42.12 
+            xmax = 42.72 
+            text = "" 
+        intervals [14]:
+            xmin = 42.72 
+            xmax = 45.21 
+            text = "فيه ترجيع دم؟ أو براز أسود؟" 
+        intervals [15]:
+            xmin = 45.21 
+            xmax = 47.41 
+            text = "" 
+        intervals [16]:
+            xmin = 47.41 
+            xmax = 49.56 
+            text = "وزنك نزل؟ الأكل بينزل عادي؟" 
+        intervals [17]:
+            xmin = 49.56 
+            xmax = 54.36 
+            text = "" 
+        intervals [18]:
+            xmin = 54.36 
+            xmax = 56.14 
+            text = "بتدخن؟ بتشرب شاي وقهوة؟" 
+        intervals [19]:
+            xmin = 56.14 
+            xmax = 59.26 
+            text = "" 
+        intervals [20]:
+            xmin = 59.26 
+            xmax = 61.13 
+            text = "حساسية من أي دوا؟" 
+        intervals [21]:
+            xmin = 61.13 
+            xmax = 62.84 
+            text = "" 
+        intervals [22]:
+            xmin = 62.84 
+            xmax = 64.75 
+            text = "طيب خليني أكشف عليك." 
+        intervals [23]:
+            xmin = 64.75 
+            xmax = 83.94 
+            text = "" 
+        intervals [24]:
+            xmin = 83.94 
+            xmax = 89.23 
+            text = "ال BP 125 على 80، heart rate 76، وال weight 80 kilo." 
+        intervals [25]:
+            xmin = 89.23 
+            xmax = 117.43 
+            text = "" 
+        intervals [26]:
+            xmin = 117.43 
+            xmax = 120.96 
+            text = "فيه epigastric tenderness، no mass، و no pallor." 
+        intervals [27]:
+            xmin = 120.96 
+            xmax = 121.32 
+            text = "" 
+        intervals [28]:
+            xmin = 121.32 
+            xmax = 126.59 
+            text = "عندك gastritis من الجرثومة، وكمان ال Cataflam بيتعب المعدة. الحمد لله مفيش علامات خطر." 
+        intervals [29]:
+            xmin = 126.59 
+            xmax = 127.12 
+            text = "" 
+        intervals [30]:
+            xmin = 127.12 
+            xmax = 130.09 
+            text = "هنعالج الجرثومة 14 days، بتلات أدوية مع بعض." 
+        intervals [31]:
+            xmin = 130.09 
+            xmax = 130.67 
+            text = "" 
+        intervals [32]:
+            xmin = 130.67 
+            xmax = 134.1 
+            text = "Nexium 40، حباية مرتين في اليوم قبل الأكل." 
+        intervals [33]:
+            xmin = 134.1 
+            xmax = 134.96 
+            text = "" 
+        intervals [34]:
+            xmin = 134.96 
+            xmax = 137.33 
+            text = "و Klacid 500 مرتين في اليوم." 
+        intervals [35]:
+            xmin = 137.33 
+            xmax = 137.79 
+            text = "" 
+        intervals [36]:
+            xmin = 137.79 
+            xmax = 140.85 
+            text = "طيب، و Amoxil 1 جرام مرتين في اليوم." 
+        intervals [37]:
+            xmin = 140.85 
+            xmax = 143.98 
+            text = "" 
+        intervals [38]:
+            xmin = 143.98 
+            xmax = 148.19 
+            text = "آه، كلهم مع بعض لمدة 14 يوم، ومتقطعش ولا يوم." 
+        intervals [39]:
+            xmin = 148.19 
+            xmax = 149.01 
+            text = "" 
+        intervals [40]:
+            xmin = 149.01 
+            xmax = 153.3 
+            text = "وبعدها Nexium 40 مرة واحدة في اليوم لمدة 4 أسابيع كمان." 
+        intervals [41]:
+            xmin = 153.3 
+            xmax = 153.76 
+            text = "" 
+        intervals [42]:
+            xmin = 153.76 
+            xmax = 156.11 
+            text = "طيب، و Gaviscon عادي لو احتجته." 
+        intervals [43]:
+            xmin = 156.11 
+            xmax = 156.44 
+            text = "" 
+        intervals [44]:
+            xmin = 156.44 
+            xmax = 158.16 
+            text = "ولازم توقف Cataflam خالص." 
+        intervals [45]:
+            xmin = 158.16 
+            xmax = 163.49 
+            text = "" 
+        intervals [46]:
+            xmin = 163.49 
+            xmax = 167.35 
+            text = "Okay، خد Panadol 500 لما يوجعك، ده مش بيتعب المعدة." 
+        intervals [47]:
+            xmin = 167.35 
+            xmax = 167.65 
+            text = "" 
+        intervals [48]:
+            xmin = 167.65 
+            xmax = 169.47 
+            text = "وقلل الشاي والقهوة والشيشة." 
+        intervals [49]:
+            xmin = 169.47 
+            xmax = 170.12 
+            text = "" 
+        intervals [50]:
+            xmin = 170.12 
+            xmax = 178.37 
+            text = "Okay، وبعد ما تخلص العلاج ب 4 أسابيع، تعيد ال H. pylori stool antigen، وتوقف Nexium قبل التحليل بأسبوعين." 
+        intervals [51]:
+            xmin = 178.37 
+            xmax = 178.87 
+            text = "" 
+        intervals [52]:
+            xmin = 178.87 
+            xmax = 184.76 
+            text = "ولو لاحظت براز أسود، أو رجعت دم، أو الوجع بقى جامد جدا، تيجي الطوارئ فورا." 
+        intervals [53]:
+            xmin = 184.76 
+            xmax = 188.25 
+            text = "" 
+        intervals [54]:
+            xmin = 188.25 
+            xmax = 189.62 
+            text = "العفو، ألف سلامة." 
+        intervals [55]:
+            xmin = 189.62 
+            xmax = 190.79 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "Patient" 
+        xmin = 0 
+        xmax = 190.79 
+        intervals: size = 25 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 5.05 
+            text = "" 
+        intervals [2]:
+            xmin = 5.05 
+            xmax = 10.27 
+            text = "أهلا يا دكتور. عندي حرقان ووجع هنا فوق السرة من شهرين." 
+        intervals [3]:
+            xmin = 10.27 
+            xmax = 12.93 
+            text = "" 
+        intervals [4]:
+            xmin = 12.93 
+            xmax = 17.19 
+            text = "لما بجوع بيزيد، وبعد الأكل بيهدى شوية. وعندي نفخة." 
+        intervals [5]:
+            xmin = 17.19 
+            xmax = 20.41 
+            text = "" 
+        intervals [6]:
+            xmin = 20.41 
+            xmax = 26.77 
+            text = "باخد Cataflam، 3 أو 4 مرات في الأسبوع، عشان ضهري بيوجعني من السواقة." 
+        intervals [7]:
+            xmin = 26.77 
+            xmax = 28.93 
+            text = "" 
+        intervals [8]:
+            xmin = 28.93 
+            xmax = 30.86 
+            text = "ساعات باخد Gaviscon شراب." 
+        intervals [9]:
+            xmin = 30.86 
+            xmax = 33.69 
+            text = "" 
+        intervals [10]:
+            xmin = 33.69 
+            xmax = 38.61 
+            text = "آه، عملت تحليل براز لجرثومة المعدة وطلع إيجابي. النتيجة أهي." 
+        intervals [11]:
+            xmin = 38.61 
+            xmax = 45.54 
+            text = "" 
+        intervals [12]:
+            xmin = 45.54 
+            xmax = 46.73 
+            text = "لا خالص." 
+        intervals [13]:
+            xmin = 46.73 
+            xmax = 50.01 
+            text = "" 
+        intervals [14]:
+            xmin = 50.01 
+            xmax = 53.63 
+            text = "لا، وزني زي ما هو، والأكل بينزل عادي." 
+        intervals [15]:
+            xmin = 53.63 
+            xmax = 56.81 
+            text = "" 
+        intervals [16]:
+            xmin = 56.81 
+            xmax = 58.87 
+            text = "بشرب شيشة، وشاي كتير." 
+        intervals [17]:
+            xmin = 58.87 
+            xmax = 61.7 
+            text = "" 
+        intervals [18]:
+            xmin = 61.7 
+            xmax = 62.42 
+            text = "لا." 
+        intervals [19]:
+            xmin = 62.42 
+            xmax = 141.43 
+            text = "" 
+        intervals [20]:
+            xmin = 141.43 
+            xmax = 143.46 
+            text = "دول كلهم مع بعض؟" 
+        intervals [21]:
+            xmin = 143.46 
+            xmax = 158.82 
+            text = "" 
+        intervals [22]:
+            xmin = 158.82 
+            xmax = 163.15 
+            text = "طب وجع ضهري آخد له إيه بدل ال Cataflam؟" 
+        intervals [23]:
+            xmin = 163.15 
+            xmax = 185.55 
+            text = "" 
+        intervals [24]:
+            xmin = 185.55 
+            xmax = 187.73 
+            text = "حاضر يا دكتور، شكرا." 
+        intervals [25]:
+            xmin = 187.73 
+            xmax = 190.79 
+            text = "" 
